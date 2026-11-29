@@ -35,6 +35,10 @@ export async function generateMetadata({
     { englishOnly: true },
   );
   const published = new Date(post.date).toISOString();
+  // Posts with a cover use it as the share image instead of the site default.
+  const shareImage = post.cover
+    ? { url: post.cover.og, width: post.cover.width, height: post.cover.height, alt: post.cover.alt }
+    : undefined;
   return {
     ...base,
     keywords: post.keywords,
@@ -47,7 +51,11 @@ export async function generateMetadata({
       authors: [AUTHOR],
       section: post.category,
       tags: post.keywords,
+      ...(shareImage && { images: [shareImage] }),
     },
+    ...(shareImage && {
+      twitter: { ...base.twitter, images: [shareImage.url] },
+    }),
   };
 }
 
@@ -76,7 +84,7 @@ export default async function NativePostPage({
     keywords: post.keywords?.join(", "),
     wordCount: markdown.split(/\s+/).filter(Boolean).length,
     timeRequired: `PT${minutes}M`,
-    image: `${SITE_URL}${OG_IMAGE.url}`,
+    image: `${SITE_URL}${post.cover?.og ?? OG_IMAGE.url}`,
     inLanguage: "en",
     isAccessibleForFree: true,
     author: {
@@ -138,6 +146,22 @@ export default async function NativePostPage({
                 </p>
               </header>
             </Reveal>
+
+            {post.cover && (
+              <Reveal delay={0.04}>
+                <figure className="mb-14 -mx-6 sm:mx-0">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={post.cover.src}
+                    alt={post.cover.alt}
+                    width={post.cover.width}
+                    height={post.cover.height}
+                    fetchPriority="high"
+                    className="w-full h-auto sm:rounded-sm border-y sm:border border-outline-variant/30"
+                  />
+                </figure>
+              </Reveal>
+            )}
 
             {post.tldr.length > 0 && (
               <Reveal delay={0.08}>

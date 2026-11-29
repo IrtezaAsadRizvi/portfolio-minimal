@@ -67,6 +67,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(post.date),
       changeFrequency: "monthly",
       priority: 0.8,
+      // Lets Google Images index the cover with its page.
+      ...(post.cover && { images: [`${SITE_URL}${post.cover.src}`] }),
     });
   }
 

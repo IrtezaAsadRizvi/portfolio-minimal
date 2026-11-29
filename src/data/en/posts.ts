@@ -21,6 +21,16 @@ export interface NativePost {
   sections?: PostSection[];
   /** Markdown file in src/content/writing (newer posts). */
   bodyFile?: string;
+  /** Cover image shown above the article and used as its share image. */
+  cover?: {
+    /** Image shown on the page (webp). */
+    src: string;
+    /** JPG copy for social previews, since some platforms skip webp. */
+    og: string;
+    alt: string;
+    width: number;
+    height: number;
+  };
 }
 
 const POSTS: NativePost[] = [
@@ -52,6 +62,13 @@ const POSTS: NativePost[] = [
       "Read the Gotchas before paying, and trial one tool per week on a real task.",
     ],
     bodyFile: "how-to-choose-the-right-ai-tool.md",
+    cover: {
+      src: "/choose-right-ai-tool-founders-guide.webp",
+      og: "/choose-right-ai-tool-founders-guide.jpg",
+      alt: "Illustration of a founder tracing a path across AI categories (NLP, generation, automation, data) toward their ideal AI tool, guided by three questions: what problem, what budget, what expertise.",
+      width: 1264,
+      height: 848,
+    },
   },
   {
     slug: "mcp-server-context-window",
