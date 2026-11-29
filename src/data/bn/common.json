@@ -32,6 +32,32 @@
   "recentWork": {
     "sectionTitle": "সাম্প্রতিক কাজ"
   },
+  "aiMegalist": {
+    "label": "AI Megalist",
+    "meta": "ফ্রি ও ওপেন সোর্স",
+    "heading": "৩৪১টি AI টুল, আপনার কাজ অনুযায়ী সাজানো।",
+    "description": "কী করতে চান বলুন, আর পেয়ে যান সময় দেওয়ার মতো দুই-তিনটি টুল। নিজে পরীক্ষা করা, সমস্যাগুলো খোলাখুলি বলা, কোনো অ্যাফিলিয়েট লিংক নেই।",
+    "prefix": "আমি চাই:",
+    "cta": "আপনার টুল খুঁজুন",
+    "guide": "৫ মিনিটে বেছে নিন",
+    "rows": [
+      {
+        "job": "মিটিং নোট নেওয়া",
+        "picks": "Granola, Fathom",
+        "anchor": "meeting-notes"
+      },
+      {
+        "job": "প্রম্পট দিয়ে অ্যাপ বানানো",
+        "picks": "Lovable, Bolt, v0",
+        "anchor": "app--web-builders-vibe-coding--no-code"
+      },
+      {
+        "job": "স্লাইড তৈরি করা",
+        "picks": "Gamma, Tome",
+        "anchor": "design-uiux-graphics-presentations"
+      }
+    ]
+  },
   "latestWriting": {
     "sectionTitle": "সাম্প্রতিক লেখা",
     "posts": [

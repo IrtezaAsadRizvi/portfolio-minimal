@@ -4,6 +4,7 @@ import CurrentFocus from "@/components/CurrentFocus";
 import ToolsAndExperiments from "@/components/ToolsAndExperiments";
 import CodeBlock from "@/components/CodeBlock";
 import AIWritings from "@/components/AIWritings";
+import AiMegalistBanner from "@/components/AiMegalistBanner";
 import TrainingList from "@/components/TrainingList";
 import Reveal from "@/components/Reveal";
 import Footer from "@/components/Footer";
@@ -26,6 +27,7 @@ export default function AIPage({ locale }: { locale: Locale }) {
       <main className="max-w-5xl mx-auto px-6 pt-16 pb-32">
         <AIHero locale={locale} />
         <CurrentFocus locale={locale} />
+        <AiMegalistBanner locale={locale} className="mb-16" />
         <Reveal>
           <div className="w-full h-px bg-outline-variant/20 mb-16 line-draw" />
         </Reveal>

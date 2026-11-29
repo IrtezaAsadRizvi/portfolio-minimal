@@ -32,6 +32,32 @@
   "recentWork": {
     "sectionTitle": "Aktuelle Arbeiten"
   },
+  "aiMegalist": {
+    "label": "AI Megalist",
+    "meta": "Kostenlos und Open Source",
+    "heading": "341 KI-Tools, sortiert nach der Aufgabe, die du erledigen willst.",
+    "description": "Sag, was du tun willst, und finde die zwei oder drei Tools, die sich lohnen. Selbst getestet, ehrliche Fallstricke, keine Affiliate-Links.",
+    "prefix": "Ich will",
+    "cta": "Tool finden",
+    "guide": "So wählst du in 5 Minuten",
+    "rows": [
+      {
+        "job": "Meeting-Notizen machen",
+        "picks": "Granola, Fathom",
+        "anchor": "meeting-notes"
+      },
+      {
+        "job": "eine App per Prompt bauen",
+        "picks": "Lovable, Bolt, v0",
+        "anchor": "app--web-builders-vibe-coding--no-code"
+      },
+      {
+        "job": "Folien erstellen",
+        "picks": "Gamma, Tome",
+        "anchor": "design-uiux-graphics-presentations"
+      }
+    ]
+  },
   "latestWriting": {
     "sectionTitle": "Neueste Beiträge",
     "posts": [

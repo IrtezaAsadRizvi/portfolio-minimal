@@ -32,6 +32,32 @@
   "recentWork": {
     "sectionTitle": "Trabajos Recientes"
   },
+  "aiMegalist": {
+    "label": "AI Megalist",
+    "meta": "Gratis y open source",
+    "heading": "341 herramientas de IA, ordenadas por la tarea que necesitas resolver.",
+    "description": "Di lo que quieres hacer y encuentra las dos o tres herramientas que valen la pena. Probadas a mano, trampas explicadas, sin enlaces de afiliado.",
+    "prefix": "Quiero",
+    "cta": "Encuentra tu herramienta",
+    "guide": "Cómo elegir en 5 minutos",
+    "rows": [
+      {
+        "job": "tomar notas de reuniones",
+        "picks": "Granola, Fathom",
+        "anchor": "meeting-notes"
+      },
+      {
+        "job": "crear una app con un prompt",
+        "picks": "Lovable, Bolt, v0",
+        "anchor": "app--web-builders-vibe-coding--no-code"
+      },
+      {
+        "job": "hacer presentaciones",
+        "picks": "Gamma, Tome",
+        "anchor": "design-uiux-graphics-presentations"
+      }
+    ]
+  },
   "latestWriting": {
     "sectionTitle": "Últimas Publicaciones",
     "posts": [

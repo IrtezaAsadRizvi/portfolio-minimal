@@ -32,6 +32,32 @@
   "recentWork": {
     "sectionTitle": "近期工作"
   },
+  "aiMegalist": {
+    "label": "AI Megalist",
+    "meta": "免费开源",
+    "heading": "341 款 AI 工具,按你要完成的任务分类。",
+    "description": "说出你想做的事,找到真正值得一试的两三款工具。亲手测试,如实说明坑点,没有推广链接。",
+    "prefix": "我想",
+    "cta": "找到你的工具",
+    "guide": "5 分钟选对工具",
+    "rows": [
+      {
+        "job": "记会议笔记",
+        "picks": "Granola, Fathom",
+        "anchor": "meeting-notes"
+      },
+      {
+        "job": "用一句提示词做出应用",
+        "picks": "Lovable, Bolt, v0",
+        "anchor": "app--web-builders-vibe-coding--no-code"
+      },
+      {
+        "job": "做幻灯片",
+        "picks": "Gamma, Tome",
+        "anchor": "design-uiux-graphics-presentations"
+      }
+    ]
+  },
   "latestWriting": {
     "sectionTitle": "最新文章",
     "posts": [

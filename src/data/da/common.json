@@ -32,6 +32,32 @@
   "recentWork": {
     "sectionTitle": "Seneste arbejde"
   },
+  "aiMegalist": {
+    "label": "AI Megalist",
+    "meta": "Gratis og open source",
+    "heading": "341 AI-værktøjer, sorteret efter den opgave, du skal have løst.",
+    "description": "Sig, hvad du vil, og find de to eller tre værktøjer, der er din tid værd. Håndtestede valg, ærlige faldgruber, ingen affiliate-links.",
+    "prefix": "Jeg vil",
+    "cta": "Find dit værktøj",
+    "guide": "Sådan vælger du på 5 minutter",
+    "rows": [
+      {
+        "job": "tage mødenoter",
+        "picks": "Granola, Fathom",
+        "anchor": "meeting-notes"
+      },
+      {
+        "job": "bygge en app ud fra en prompt",
+        "picks": "Lovable, Bolt, v0",
+        "anchor": "app--web-builders-vibe-coding--no-code"
+      },
+      {
+        "job": "lave slides",
+        "picks": "Gamma, Tome",
+        "anchor": "design-uiux-graphics-presentations"
+      }
+    ]
+  },
   "latestWriting": {
     "sectionTitle": "Seneste indlæg",
     "posts": [

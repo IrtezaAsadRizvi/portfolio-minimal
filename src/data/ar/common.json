@@ -32,6 +32,32 @@
   "recentWork": {
     "sectionTitle": "أعمال حديثة"
   },
+  "aiMegalist": {
+    "label": "AI Megalist",
+    "meta": "مجاني ومفتوح المصدر",
+    "heading": "341 أداة ذكاء اصطناعي، مرتبة حسب المهمة التي تريد إنجازها.",
+    "description": "قل ما تريد فعله واحصل على أداتين أو ثلاث تستحق وقتك. اختيارات مُجرّبة يدويًا، وعيوب مذكورة بصراحة، ودون روابط تسويق بالعمولة.",
+    "prefix": "أريد أن",
+    "cta": "اعثر على أداتك",
+    "guide": "كيف تختار في 5 دقائق",
+    "rows": [
+      {
+        "job": "أدوّن ملاحظات الاجتماعات",
+        "picks": "Granola, Fathom",
+        "anchor": "meeting-notes"
+      },
+      {
+        "job": "أبني تطبيقًا من موجّه",
+        "picks": "Lovable, Bolt, v0",
+        "anchor": "app--web-builders-vibe-coding--no-code"
+      },
+      {
+        "job": "أصنع شرائح عرض",
+        "picks": "Gamma, Tome",
+        "anchor": "design-uiux-graphics-presentations"
+      }
+    ]
+  },
   "latestWriting": {
     "sectionTitle": "أحدث المقالات",
     "posts": [

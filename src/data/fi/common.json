@@ -32,6 +32,32 @@
   "recentWork": {
     "sectionTitle": "Tuoreimmat työt"
   },
+  "aiMegalist": {
+    "label": "AI Megalist",
+    "meta": "Ilmainen ja avoin lähdekoodi",
+    "heading": "341 tekoälytyökalua, järjestetty tehtävän mukaan.",
+    "description": "Kerro, mitä haluat tehdä, ja löydä ne kaksi tai kolme työkalua, jotka ovat aikasi arvoisia. Itse testattuja, rehelliset sudenkuopat, ei kumppanilinkkejä.",
+    "prefix": "Haluan",
+    "cta": "Löydä työkalusi",
+    "guide": "Näin valitset 5 minuutissa",
+    "rows": [
+      {
+        "job": "tehdä kokousmuistiinpanot",
+        "picks": "Granola, Fathom",
+        "anchor": "meeting-notes"
+      },
+      {
+        "job": "rakentaa sovelluksen promptista",
+        "picks": "Lovable, Bolt, v0",
+        "anchor": "app--web-builders-vibe-coding--no-code"
+      },
+      {
+        "job": "tehdä diaesityksen",
+        "picks": "Gamma, Tome",
+        "anchor": "design-uiux-graphics-presentations"
+      }
+    ]
+  },
   "latestWriting": {
     "sectionTitle": "Uusimmat kirjoitukset",
     "posts": [
