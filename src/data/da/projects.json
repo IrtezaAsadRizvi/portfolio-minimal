@@ -15,6 +15,42 @@
   ],
   "projects": [
     {
+      "title": "AI Megalist",
+      "category": "AI",
+      "tag": "Indeks over AI-værktøjer",
+      "description": "Et open source-indeks over 341 AI-værktøjer sorteret efter den opgave, du skal have løst, med rollebaserede stacks til iværksættere, marketingfolk, skabere og udviklere.",
+      "stack": ["Markdown", "TypeScript", "YAML"],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/ai-megalist"
+      },
+      "showOnHomePage": true
+    },
+    {
+      "title": "prompt-injection-agent-demo",
+      "category": "AI",
+      "tag": "AI / Sikkerhed",
+      "description": "Kørbare prompt injection-angreb på AI-agenter og de forsvar, der stopper dem. Kører offline på under et minut, uden API-nøgle og uden afhængigheder.",
+      "stack": ["JavaScript", "Node.js"],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/prompt-injection-agent-demo"
+      },
+      "showOnHomePage": true
+    },
+    {
+      "title": "mcp-stateless-migration",
+      "category": "Tools",
+      "tag": "Udviklerværktøjer",
+      "description": "Ledsagende kode til at migrere en MCP-server fra stateful til stateless (specifikation 2026-07-28). Håndskrevet uden SDK, med en load-balanceret demo og 12 tests.",
+      "stack": ["TypeScript", "Node.js", "MCP"],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/mcp-stateless-migration"
+      },
+      "showOnHomePage": true
+    },
+    {
       "title": "claude-human-review",
       "slug": "claude-human-review",
       "category": "Tools",
@@ -64,7 +100,7 @@
         "label": "Læs mere",
         "href": "/projects/bg-remover-ai"
       },
-      "showOnHomePage": true
+      "showOnHomePage": false
     },
     {
       "title": "MERN MCP",
@@ -77,7 +113,7 @@
         "label": "Læs mere",
         "href": "/projects/mern-mcp"
       },
-      "showOnHomePage": true
+      "showOnHomePage": false
     },
     {
       "title": "Mars Snap",
@@ -89,37 +125,6 @@
       "link": {
         "label": "Læs mere",
         "href": "/projects/mars-snap"
-      },
-      "showOnHomePage": true
-    },
-    {
-      "title": "prompt-injection-agent-demo",
-      "category": "AI",
-      "tag": "AI / Sikkerhed",
-      "description": "Kørbare prompt injection-angreb på AI-agenter og de forsvar, der stopper dem. Kører offline på under et minut, uden API-nøgle og uden afhængigheder.",
-      "stack": [
-        "JavaScript",
-        "Node.js"
-      ],
-      "link": {
-        "label": "GitHub",
-        "href": "https://github.com/IrtezaAsadRizvi/prompt-injection-agent-demo"
-      },
-      "showOnHomePage": false
-    },
-    {
-      "title": "mcp-stateless-migration",
-      "category": "Tools",
-      "tag": "Udviklerværktøjer",
-      "description": "Ledsagende kode til at migrere en MCP-server fra stateful til stateless (specifikation 2026-07-28). Håndskrevet uden SDK, med en load-balanceret demo og 12 tests.",
-      "stack": [
-        "TypeScript",
-        "Node.js",
-        "MCP"
-      ],
-      "link": {
-        "label": "GitHub",
-        "href": "https://github.com/IrtezaAsadRizvi/mcp-stateless-migration"
       },
       "showOnHomePage": false
     },

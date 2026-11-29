@@ -15,6 +15,42 @@
   ],
   "projects": [
     {
+      "title": "AI Megalist",
+      "category": "AI",
+      "tag": "AI 工具索引",
+      "description": "一个开源的 AI 工具索引,收录 341 款工具,按你要完成的任务分类,并为创业者、营销人员、创作者和工程师提供按角色整理的工具组合。",
+      "stack": ["Markdown", "TypeScript", "YAML"],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/ai-megalist"
+      },
+      "showOnHomePage": true
+    },
+    {
+      "title": "prompt-injection-agent-demo",
+      "category": "AI",
+      "tag": "AI / 安全",
+      "description": "可运行的 AI 智能体提示词注入攻击,以及能挡住它们的防御方法。离线运行,一分钟内跑完,无需 API 密钥,零依赖。",
+      "stack": ["JavaScript", "Node.js"],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/prompt-injection-agent-demo"
+      },
+      "showOnHomePage": true
+    },
+    {
+      "title": "mcp-stateless-migration",
+      "category": "Tools",
+      "tag": "开发者工具",
+      "description": "将 MCP 服务器从有状态迁移到无状态(2026-07-28 规范)的配套代码。不依赖 SDK 手写实现,附带负载均衡演示和 12 个测试。",
+      "stack": ["TypeScript", "Node.js", "MCP"],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/mcp-stateless-migration"
+      },
+      "showOnHomePage": true
+    },
+    {
       "title": "claude-human-review",
       "category": "Tools",
       "tag": "开发者工具",
@@ -60,7 +96,7 @@
         "label": "GitHub",
         "href": "https://github.com/IrtezaAsadRizvi/bg-remover-ai"
       },
-      "showOnHomePage": true
+      "showOnHomePage": false
     },
     {
       "title": "MERN MCP",
@@ -72,7 +108,7 @@
         "label": "GitHub",
         "href": "https://github.com/IrtezaAsadRizvi/mern-mcp"
       },
-      "showOnHomePage": true
+      "showOnHomePage": false
     },
     {
       "title": "Mars Snap",
@@ -83,37 +119,6 @@
       "link": {
         "label": "GitHub",
         "href": "https://github.com/IrtezaAsadRizvi/mars-snap"
-      },
-      "showOnHomePage": true
-    },
-    {
-      "title": "prompt-injection-agent-demo",
-      "category": "AI",
-      "tag": "AI / 安全",
-      "description": "可运行的 AI 智能体提示词注入攻击,以及能挡住它们的防御方法。离线运行,一分钟内跑完,无需 API 密钥,零依赖。",
-      "stack": [
-        "JavaScript",
-        "Node.js"
-      ],
-      "link": {
-        "label": "GitHub",
-        "href": "https://github.com/IrtezaAsadRizvi/prompt-injection-agent-demo"
-      },
-      "showOnHomePage": false
-    },
-    {
-      "title": "mcp-stateless-migration",
-      "category": "Tools",
-      "tag": "开发者工具",
-      "description": "将 MCP 服务器从有状态迁移到无状态(2026-07-28 规范)的配套代码。不依赖 SDK 手写实现,附带负载均衡演示和 12 个测试。",
-      "stack": [
-        "TypeScript",
-        "Node.js",
-        "MCP"
-      ],
-      "link": {
-        "label": "GitHub",
-        "href": "https://github.com/IrtezaAsadRizvi/mcp-stateless-migration"
       },
       "showOnHomePage": false
     },

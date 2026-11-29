@@ -15,6 +15,42 @@
   ],
   "projects": [
     {
+      "title": "AI Megalist",
+      "category": "AI",
+      "tag": "KI-Tool-Verzeichnis",
+      "description": "Ein Open-Source-Verzeichnis mit 341 KI-Tools, sortiert nach der Aufgabe, die du erledigen willst, mit fertigen Stacks für Gründer, Marketer, Creator und Entwickler.",
+      "stack": ["Markdown", "TypeScript", "YAML"],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/ai-megalist"
+      },
+      "showOnHomePage": true
+    },
+    {
+      "title": "prompt-injection-agent-demo",
+      "category": "AI",
+      "tag": "KI / Sicherheit",
+      "description": "Lauffähige Prompt-Injection-Angriffe auf KI-Agenten und die Abwehrmaßnahmen, die sie stoppen. Läuft offline in unter einer Minute, ohne API-Key und ohne Abhängigkeiten.",
+      "stack": ["JavaScript", "Node.js"],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/prompt-injection-agent-demo"
+      },
+      "showOnHomePage": true
+    },
+    {
+      "title": "mcp-stateless-migration",
+      "category": "Tools",
+      "tag": "Entwickler-Tools",
+      "description": "Begleitcode zur Migration eines MCP-Servers von zustandsbehaftet zu zustandslos (Spezifikation 2026-07-28). Handgeschrieben ohne SDK, mit Load-Balancer-Demo und 12 Tests.",
+      "stack": ["TypeScript", "Node.js", "MCP"],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/mcp-stateless-migration"
+      },
+      "showOnHomePage": true
+    },
+    {
       "title": "claude-human-review",
       "category": "Tools",
       "tag": "Entwickler-Tools",
@@ -60,7 +96,7 @@
         "label": "GitHub",
         "href": "https://github.com/IrtezaAsadRizvi/bg-remover-ai"
       },
-      "showOnHomePage": true
+      "showOnHomePage": false
     },
     {
       "title": "MERN MCP",
@@ -72,7 +108,7 @@
         "label": "GitHub",
         "href": "https://github.com/IrtezaAsadRizvi/mern-mcp"
       },
-      "showOnHomePage": true
+      "showOnHomePage": false
     },
     {
       "title": "Mars Snap",
@@ -83,37 +119,6 @@
       "link": {
         "label": "GitHub",
         "href": "https://github.com/IrtezaAsadRizvi/mars-snap"
-      },
-      "showOnHomePage": true
-    },
-    {
-      "title": "prompt-injection-agent-demo",
-      "category": "AI",
-      "tag": "KI / Sicherheit",
-      "description": "Lauffähige Prompt-Injection-Angriffe auf KI-Agenten und die Abwehrmaßnahmen, die sie stoppen. Läuft offline in unter einer Minute, ohne API-Key und ohne Abhängigkeiten.",
-      "stack": [
-        "JavaScript",
-        "Node.js"
-      ],
-      "link": {
-        "label": "GitHub",
-        "href": "https://github.com/IrtezaAsadRizvi/prompt-injection-agent-demo"
-      },
-      "showOnHomePage": false
-    },
-    {
-      "title": "mcp-stateless-migration",
-      "category": "Tools",
-      "tag": "Entwickler-Tools",
-      "description": "Begleitcode zur Migration eines MCP-Servers von zustandsbehaftet zu zustandslos (Spezifikation 2026-07-28). Handgeschrieben ohne SDK, mit Load-Balancer-Demo und 12 Tests.",
-      "stack": [
-        "TypeScript",
-        "Node.js",
-        "MCP"
-      ],
-      "link": {
-        "label": "GitHub",
-        "href": "https://github.com/IrtezaAsadRizvi/mcp-stateless-migration"
       },
       "showOnHomePage": false
     },
