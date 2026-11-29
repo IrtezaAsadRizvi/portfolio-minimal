@@ -87,6 +87,37 @@
       "showOnHomePage": true
     },
     {
+      "title": "prompt-injection-agent-demo",
+      "category": "AI",
+      "tag": "AI / নিরাপত্তা",
+      "description": "AI এজেন্টের বিরুদ্ধে চালানো যায় এমন প্রম্পট ইনজেকশন আক্রমণ এবং সেগুলো ঠেকানোর প্রতিরক্ষা। এক মিনিটের মধ্যে অফলাইনে চলে, API key বা ডিপেন্ডেন্সি ছাড়াই।",
+      "stack": [
+        "JavaScript",
+        "Node.js"
+      ],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/prompt-injection-agent-demo"
+      },
+      "showOnHomePage": false
+    },
+    {
+      "title": "mcp-stateless-migration",
+      "category": "Tools",
+      "tag": "ডেভেলপার টুল",
+      "description": "একটি MCP সার্ভারকে স্টেটফুল থেকে স্টেটলেসে (স্পেক 2026-07-28) মাইগ্রেট করার সহায়ক কোড। SDK ছাড়া হাতে লেখা, লোড ব্যালান্সড ডেমো এবং ১২টি টেস্ট সহ।",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "MCP"
+      ],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/mcp-stateless-migration"
+      },
+      "showOnHomePage": false
+    },
+    {
       "title": "Short Video Subtitle Automation",
       "category": "AI",
       "tag": "AI / অটোমেশন",

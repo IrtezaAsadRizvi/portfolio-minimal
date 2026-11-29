@@ -49,6 +49,18 @@
         "status": "浏览器 · ONNX Runtime",
         "description": "一款快速、隐私、无服务器的去背景工具,通过 ONNX 模型完全在浏览器中运行。无上传、无追踪 - 探索 2026 年到底能把多少真实的 ML 推到客户端。",
         "github_url": "https://github.com/IrtezaAsadRizvi/bg-remover-ai"
+      },
+      {
+        "name": "mcp-stateless-migration",
+        "status": "开源 · MCP 服务器",
+        "description": "一个用 TypeScript 手写的 MCP 服务器,从旧的有状态协议迁移到无状态的 2026-07-28 规范。无 SDK、零依赖,附带 3 副本负载均衡演示,以及针对静默故障的测试。",
+        "github_url": "https://github.com/IrtezaAsadRizvi/mcp-stateless-migration"
+      },
+      {
+        "name": "prompt-injection-agent-demo",
+        "status": "开源 · AI 安全",
+        "description": "可运行的 AI 智能体提示词注入攻击演示:CI 令牌泄露、Markdown 图片外泄、被投毒的 MCP 工具描述和不可见 Unicode。展示哪些防御有效、哪些无效。离线运行,无需 API 密钥。",
+        "github_url": "https://github.com/IrtezaAsadRizvi/prompt-injection-agent-demo"
       }
     ]
   },

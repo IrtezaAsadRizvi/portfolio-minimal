@@ -87,6 +87,37 @@
       "showOnHomePage": true
     },
     {
+      "title": "prompt-injection-agent-demo",
+      "category": "AI",
+      "tag": "AI / 安全",
+      "description": "可运行的 AI 智能体提示词注入攻击,以及能挡住它们的防御方法。离线运行,一分钟内跑完,无需 API 密钥,零依赖。",
+      "stack": [
+        "JavaScript",
+        "Node.js"
+      ],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/prompt-injection-agent-demo"
+      },
+      "showOnHomePage": false
+    },
+    {
+      "title": "mcp-stateless-migration",
+      "category": "Tools",
+      "tag": "开发者工具",
+      "description": "将 MCP 服务器从有状态迁移到无状态(2026-07-28 规范)的配套代码。不依赖 SDK 手写实现,附带负载均衡演示和 12 个测试。",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "MCP"
+      ],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/mcp-stateless-migration"
+      },
+      "showOnHomePage": false
+    },
+    {
       "title": "Short Video Subtitle Automation",
       "category": "AI",
       "tag": "AI / 自动化",

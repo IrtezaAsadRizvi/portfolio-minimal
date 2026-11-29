@@ -49,6 +49,18 @@
         "status": "Navegador · ONNX Runtime",
         "description": "Una herramienta rápida, privada y sin servidor para eliminar fondos que se ejecuta enteramente en el navegador con modelos ONNX. Sin uploads ni tracking - explorando cuánto ML real puede entregarse al cliente en 2026.",
         "github_url": "https://github.com/IrtezaAsadRizvi/bg-remover-ai"
+      },
+      {
+        "name": "mcp-stateless-migration",
+        "status": "Open Source · Servidor MCP",
+        "description": "Un servidor MCP escrito a mano en TypeScript, migrado del antiguo protocolo con estado a la especificación sin estado 2026-07-28. Sin SDK ni dependencias, con una demo de balanceo de carga en 3 réplicas y tests para los fallos silenciosos.",
+        "github_url": "https://github.com/IrtezaAsadRizvi/mcp-stateless-migration"
+      },
+      {
+        "name": "prompt-injection-agent-demo",
+        "status": "Open Source · Seguridad de IA",
+        "description": "Ataques de prompt injection ejecutables contra agentes de IA: un token de CI filtrado, exfiltración con imágenes markdown, descripciones de herramientas MCP envenenadas y Unicode invisible. Muestra qué defensas funcionan y cuáles no. Sin conexión, sin API key.",
+        "github_url": "https://github.com/IrtezaAsadRizvi/prompt-injection-agent-demo"
       }
     ]
   },

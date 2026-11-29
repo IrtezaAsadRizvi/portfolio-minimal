@@ -93,6 +93,37 @@
       "showOnHomePage": true
     },
     {
+      "title": "prompt-injection-agent-demo",
+      "category": "AI",
+      "tag": "AI / Tietoturva",
+      "description": "Ajettavia prompt injection -hyökkäyksiä tekoälyagentteja vastaan ja puolustukset, jotka pysäyttävät ne. Toimii offline alle minuutissa, ilman API-avainta ja riippuvuuksia.",
+      "stack": [
+        "JavaScript",
+        "Node.js"
+      ],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/prompt-injection-agent-demo"
+      },
+      "showOnHomePage": false
+    },
+    {
+      "title": "mcp-stateless-migration",
+      "category": "Tools",
+      "tag": "Kehittäjätyökalut",
+      "description": "Oheiskoodi MCP-palvelimen siirtämiseen tilallisesta tilattomaan (määrittely 2026-07-28). Käsin kirjoitettu ilman SDK:ta, mukana kuormantasattu demo ja 12 testiä.",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "MCP"
+      ],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/mcp-stateless-migration"
+      },
+      "showOnHomePage": false
+    },
+    {
       "title": "Short Video Subtitle Automation",
       "category": "AI",
       "tag": "AI / Automaatio",

@@ -87,6 +87,37 @@
       "showOnHomePage": true
     },
     {
+      "title": "prompt-injection-agent-demo",
+      "category": "AI",
+      "tag": "KI / Sicherheit",
+      "description": "Lauffähige Prompt-Injection-Angriffe auf KI-Agenten und die Abwehrmaßnahmen, die sie stoppen. Läuft offline in unter einer Minute, ohne API-Key und ohne Abhängigkeiten.",
+      "stack": [
+        "JavaScript",
+        "Node.js"
+      ],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/prompt-injection-agent-demo"
+      },
+      "showOnHomePage": false
+    },
+    {
+      "title": "mcp-stateless-migration",
+      "category": "Tools",
+      "tag": "Entwickler-Tools",
+      "description": "Begleitcode zur Migration eines MCP-Servers von zustandsbehaftet zu zustandslos (Spezifikation 2026-07-28). Handgeschrieben ohne SDK, mit Load-Balancer-Demo und 12 Tests.",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "MCP"
+      ],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/mcp-stateless-migration"
+      },
+      "showOnHomePage": false
+    },
+    {
       "title": "Short Video Subtitle Automation",
       "category": "AI",
       "tag": "KI / Automatisierung",

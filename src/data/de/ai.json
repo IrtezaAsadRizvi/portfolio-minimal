@@ -49,6 +49,18 @@
         "status": "Browser · ONNX Runtime",
         "description": "Ein schnelles, privates, serverloses Tool zum Entfernen von Hintergründen, das vollständig im Browser über ONNX-Modelle läuft. Keine Uploads, kein Tracking - eine Erkundung, wie viel echtes ML man 2026 zum Client ausliefern kann.",
         "github_url": "https://github.com/IrtezaAsadRizvi/bg-remover-ai"
+      },
+      {
+        "name": "mcp-stateless-migration",
+        "status": "Open Source · MCP-Server",
+        "description": "Ein handgeschriebener MCP-Server in TypeScript, migriert vom alten zustandsbehafteten Protokoll auf die zustandslose Spezifikation 2026-07-28. Kein SDK, keine Abhängigkeiten, eine Load-Balancer-Demo mit 3 Repliken und Tests für die stillen Fehler.",
+        "github_url": "https://github.com/IrtezaAsadRizvi/mcp-stateless-migration"
+      },
+      {
+        "name": "prompt-injection-agent-demo",
+        "status": "Open Source · KI-Sicherheit",
+        "description": "Lauffähige Prompt-Injection-Angriffe auf KI-Agenten: ein geleakter CI-Token, Datenabfluss über Markdown-Bilder, vergiftete MCP-Tool-Beschreibungen und unsichtbares Unicode. Zeigt, welche Abwehr hält und welche nicht. Offline, ohne API-Key.",
+        "github_url": "https://github.com/IrtezaAsadRizvi/prompt-injection-agent-demo"
       }
     ]
   },

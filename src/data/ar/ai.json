@@ -49,6 +49,18 @@
         "status": "متصفح · ONNX Runtime",
         "description": "أداة سريعة وخاصة وبدون خادم لإزالة الخلفية تعمل بالكامل في المتصفح عبر نماذج ONNX. لا رفع ولا تتبّع - استكشاف لكم من ML الحقيقي يمكن دفعه إلى العميل في 2026.",
         "github_url": "https://github.com/IrtezaAsadRizvi/bg-remover-ai"
+      },
+      {
+        "name": "mcp-stateless-migration",
+        "status": "مفتوح المصدر · خادم MCP",
+        "description": "خادم MCP مكتوب يدويًا بلغة TypeScript، تم ترحيله من البروتوكول القديم ذي الحالة إلى مواصفة 2026-07-28 عديمة الحالة. بدون SDK وبدون اعتماديات، مع عرض لموازن أحمال بثلاث نسخ واختبارات للأخطاء الصامتة.",
+        "github_url": "https://github.com/IrtezaAsadRizvi/mcp-stateless-migration"
+      },
+      {
+        "name": "prompt-injection-agent-demo",
+        "status": "مفتوح المصدر · أمن الذكاء الاصطناعي",
+        "description": "هجمات حقن موجّهات قابلة للتشغيل ضد وكلاء الذكاء الاصطناعي: تسريب رمز CI، وتهريب البيانات عبر صور markdown، وأوصاف أدوات MCP مسمومة، وUnicode غير مرئي. يوضح أي الدفاعات تصمد وأيها لا يصمد. يعمل دون اتصال وبدون مفتاح API.",
+        "github_url": "https://github.com/IrtezaAsadRizvi/prompt-injection-agent-demo"
       }
     ]
   },

@@ -49,6 +49,18 @@
         "status": "Selain · ONNX Runtime",
         "description": "Nopea, yksityinen ja palvelimeton taustanpoistotyökalu, joka toimii kokonaan selaimessa ONNX-malleilla. Ei latauksia, ei seurantaa - tutkii, kuinka paljon aitoa ML:ää voi toimittaa asiakaspäähän vuonna 2026.",
         "github_url": "https://github.com/IrtezaAsadRizvi/bg-remover-ai"
+      },
+      {
+        "name": "mcp-stateless-migration",
+        "status": "Open Source · MCP-palvelin",
+        "description": "Käsin kirjoitettu MCP-palvelin TypeScriptillä, siirretty vanhasta tilallisesta protokollasta tilattomaan 2026-07-28-määrittelyyn. Ei SDK:ta eikä riippuvuuksia, mukana 3 replikan kuormantasaajademo ja testit hiljaisille virheille.",
+        "github_url": "https://github.com/IrtezaAsadRizvi/mcp-stateless-migration"
+      },
+      {
+        "name": "prompt-injection-agent-demo",
+        "status": "Open Source · Tekoälyn tietoturva",
+        "description": "Ajettavia prompt injection -hyökkäyksiä tekoälyagentteja vastaan: vuotanut CI-tunniste, tietojen vuotaminen markdown-kuvien kautta, myrkytetyt MCP-työkalukuvaukset ja näkymätön Unicode. Näyttää, mitkä puolustukset kestävät ja mitkä eivät. Offline, ilman API-avainta.",
+        "github_url": "https://github.com/IrtezaAsadRizvi/prompt-injection-agent-demo"
       }
     ]
   },

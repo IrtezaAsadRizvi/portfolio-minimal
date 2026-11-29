@@ -87,6 +87,37 @@
       "showOnHomePage": true
     },
     {
+      "title": "prompt-injection-agent-demo",
+      "category": "AI",
+      "tag": "ذكاء اصطناعي / أمن",
+      "description": "هجمات حقن موجّهات قابلة للتشغيل ضد وكلاء الذكاء الاصطناعي، والدفاعات التي توقفها. تعمل دون اتصال في أقل من دقيقة، بدون مفتاح API وبدون اعتماديات.",
+      "stack": [
+        "JavaScript",
+        "Node.js"
+      ],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/prompt-injection-agent-demo"
+      },
+      "showOnHomePage": false
+    },
+    {
+      "title": "mcp-stateless-migration",
+      "category": "Tools",
+      "tag": "أدوات للمطوّرين",
+      "description": "شيفرة مرافقة لترحيل خادم MCP من ذي حالة إلى عديم الحالة (مواصفة 2026-07-28). مكتوبة يدويًا بدون SDK، مع عرض خلف موازن أحمال و12 اختبارًا.",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "MCP"
+      ],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/mcp-stateless-migration"
+      },
+      "showOnHomePage": false
+    },
+    {
       "title": "Short Video Subtitle Automation",
       "category": "AI",
       "tag": "ذكاء اصطناعي / أتمتة",

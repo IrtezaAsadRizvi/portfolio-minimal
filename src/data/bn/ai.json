@@ -49,6 +49,18 @@
         "status": "ব্রাউজার · ONNX Runtime",
         "description": "একটি দ্রুত, প্রাইভেট, সার্ভারলেস ব্যাকগ্রাউন্ড রিমুভাল টুল যা ONNX মডেলের মাধ্যমে সম্পূর্ণরূপে ব্রাউজারে চলে। কোনো আপলোড নেই, কোনো ট্র্যাকিং নেই - ২০২৬-এ ক্লায়েন্টে কতটুকু বাস্তব ML পাঠানো যায় তা অন্বেষণ।",
         "github_url": "https://github.com/IrtezaAsadRizvi/bg-remover-ai"
+      },
+      {
+        "name": "mcp-stateless-migration",
+        "status": "ওপেন সোর্স · MCP সার্ভার",
+        "description": "TypeScript-এ হাতে লেখা একটি MCP সার্ভার, পুরনো স্টেটফুল প্রোটোকল থেকে স্টেটলেস 2026-07-28 স্পেকে মাইগ্রেট করা। কোনো SDK বা ডিপেন্ডেন্সি নেই, ৩টি রেপ্লিকার লোড ব্যালান্সার ডেমো এবং নিঃশব্দ বাগের জন্য টেস্ট সহ।",
+        "github_url": "https://github.com/IrtezaAsadRizvi/mcp-stateless-migration"
+      },
+      {
+        "name": "prompt-injection-agent-demo",
+        "status": "ওপেন সোর্স · AI নিরাপত্তা",
+        "description": "AI এজেন্টের বিরুদ্ধে চালানো যায় এমন প্রম্পট ইনজেকশন আক্রমণ: ফাঁস হওয়া CI টোকেন, markdown ছবি দিয়ে ডেটা পাচার, বিষাক্ত MCP টুল বর্ণনা এবং অদৃশ্য Unicode। কোন প্রতিরক্ষা কাজ করে আর কোনটা করে না, তা দেখায়। অফলাইন, API key ছাড়া।",
+        "github_url": "https://github.com/IrtezaAsadRizvi/prompt-injection-agent-demo"
       }
     ]
   },

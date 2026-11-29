@@ -87,6 +87,37 @@
       "showOnHomePage": true
     },
     {
+      "title": "prompt-injection-agent-demo",
+      "category": "AI",
+      "tag": "IA / Seguridad",
+      "description": "Ataques de prompt injection ejecutables contra agentes de IA y las defensas que los detienen. Funciona sin conexión en menos de un minuto, sin API key ni dependencias.",
+      "stack": [
+        "JavaScript",
+        "Node.js"
+      ],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/prompt-injection-agent-demo"
+      },
+      "showOnHomePage": false
+    },
+    {
+      "title": "mcp-stateless-migration",
+      "category": "Tools",
+      "tag": "Herramientas para Devs",
+      "description": "Código de apoyo para migrar un servidor MCP de con estado a sin estado (especificación 2026-07-28). Escrito a mano sin SDK, con una demo con balanceo de carga y 12 tests.",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "MCP"
+      ],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/mcp-stateless-migration"
+      },
+      "showOnHomePage": false
+    },
+    {
       "title": "Short Video Subtitle Automation",
       "category": "AI",
       "tag": "IA / Automatización",
