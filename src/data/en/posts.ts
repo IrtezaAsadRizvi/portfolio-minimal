@@ -121,7 +121,7 @@ const POSTS: NativePost[] = [
         heading: "The four loops that keep showing up",
         level: 2,
         paragraphs: [
-          "After a year of shipping AI features into real codebases - both at $work and across the open-source projects I link to from the home page - I keep coming back to the same four loops. Most other patterns I've seen reduce to one of these.",
+          "After a year of shipping AI features into real codebases - both at my day job and across the open-source projects I link to from the home page - I keep coming back to the same four loops. Most other patterns I've seen reduce to one of these.",
         ],
       },
       {

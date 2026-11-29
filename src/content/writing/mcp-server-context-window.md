@@ -113,8 +113,6 @@ A few honest caveats about this measurement:
 - **Token counts are model specific.** Different models use different tokenizers, so run it against the model you actually ship with.
 - **The SDKs move fast.** MCP shipped its biggest spec rewrite in July 2026, so pin your versions and check the import paths if something has shifted.
 
-**My numbers:** \[run `tool-tax.ts` on my own setup and paste the two tables here\]
-
 ## It's not just the bill
 
 **The bigger cost is that a crowded context makes the model worse at picking the right tool.** If this were only about money, prompt caching would mostly solve it and I would not be writing this. It's about attention.

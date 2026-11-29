@@ -105,7 +105,7 @@ const personSchema = {
   name: AUTHOR,
   givenName: "Irteza",
   familyName: "Asad Rizvi",
-  alternateName: ["Irteza", "Irteza Rizvi"],
+  alternateName: ["Irteza Asad", "Irteza", "Irteza Rizvi"],
   url: SITE_URL,
   image: `${SITE_URL}/logo.png`,
   jobTitle: "Senior Software Engineer · AI Automation Engineer",

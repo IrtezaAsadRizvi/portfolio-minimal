@@ -13,7 +13,7 @@ import ReadingProgress from "@/components/article/ReadingProgress";
 import TableOfContents from "@/components/article/TableOfContents";
 
 const SITE_URL = "https://irtezaasadrizvi.github.io";
-const AUTHOR = "Irteza Asad Rizvi";
+const AUTHOR = "Irteza Asad";
 
 export function generateStaticParams() {
   return nativePostSlugs.map((slug) => ({ slug }));
@@ -89,12 +89,12 @@ export default async function NativePostPage({
     isAccessibleForFree: true,
     author: {
       "@type": "Person",
-      name: "Irteza Asad Rizvi",
+      name: AUTHOR,
       url: SITE_URL,
     },
     publisher: {
       "@type": "Person",
-      name: "Irteza Asad Rizvi",
+      name: AUTHOR,
       url: SITE_URL,
     },
     mainEntityOfPage: {
@@ -142,7 +142,7 @@ export default async function NativePostPage({
                   </p>
                 )}
                 <p className="mt-8 pt-6 border-t border-outline-variant/30 text-sm text-on-surface-variant/80">
-                  By <span className="text-on-surface">Irteza Asad Rizvi</span>
+                  By <span className="text-on-surface">{AUTHOR}</span>
                 </p>
               </header>
             </Reveal>
