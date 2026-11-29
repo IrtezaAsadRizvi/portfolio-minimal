@@ -101,6 +101,13 @@ const POSTS: NativePost[] = [
       "The leverage is in narrow, well-scoped agent loops, not 'replace your engineers'. I suspect this is also the part that will age well.",
       "If you're hiring or being hired in 2026, these are the skills I'd test for and demonstrate.",
     ],
+    cover: {
+      src: "/ai-enabled-web-development-workflow.webp",
+      og: "/ai-enabled-web-development-workflow.jpg",
+      alt: "Illustration of AI-enabled web development: automated design and AI-optimized code flowing through testing, staging and deployment to a production-ready site.",
+      width: 1264,
+      height: 848,
+    },
     sections: [
       {
         heading: "What I actually mean by AI-enabled web development",
