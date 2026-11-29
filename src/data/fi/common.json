@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Irteza Asad Rizvi - Senior Full-Stack- & AI-automaatioinsinööri",
-    "description": "Senior full-stack -insinööri ja AI-automaation asiantuntija. Toimitan tuotantokäyttöön valmiita web-järjestelmiä Next.js:llä, Node.js:llä ja MERN-stackilla sekä rakennan LLM-pohjaisia agentteja, Claude Code -lisäosia ja MCP-palvelimia, jotka automatisoivat todellisia engineering-työnkulkuja."
+    "title": "Irteza Asad Rizvi - Full-Stack- & AI-automaatioinsinööri",
+    "description": "Senior full-stack -insinööri ja AI-automaation asiantuntija. Teen Next.js-, Node.js- ja MERN-appeja, LLM-agentteja, Claude Code -lisäosia ja MCP-palvelimia."
   },
   "navigation": {
     "logo": "Irteza",
@@ -36,6 +36,11 @@
     "sectionTitle": "Uusimmat kirjoitukset",
     "posts": [
       {
+        "title": "How to Choose the Right AI Tool: A 5-Minute Guide for Founders",
+        "date": "NOV 2026",
+        "href": "/writing/how-to-choose-the-right-ai-tool"
+      },
+      {
         "title": "Your MCP Server Is Eating Your Context Window",
         "date": "MARRAS 2026",
         "href": "/writing/mcp-server-context-window"
@@ -59,11 +64,6 @@
         "title": "How Node.js Handles 10,000 Requests",
         "date": "MAALIS 2026",
         "href": "https://blog.devops.dev/how-node-js-handles-10000-requests-61911c846d45"
-      },
-      {
-        "title": "When Your VPS Gets Hacked: Finding a Miner on Our Server",
-        "date": "JOULU 2025",
-        "href": "https://blog.cubed.run/when-your-vps-gets-hacked-how-i-found-a-miner-running-on-our-server-65771b3f532c"
       }
     ]
   },

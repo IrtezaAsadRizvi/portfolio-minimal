@@ -26,7 +26,7 @@ export async function generateMetadata({
   return buildMetadata("en", `/projects/${slug}`, {
     title: study.metaTitle,
     description: study.metaDescription,
-  });
+  }, { englishOnly: true });
 }
 
 export default async function ProjectCaseStudy({

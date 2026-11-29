@@ -13,22 +13,23 @@ const HTML_LANG: Record<Locale, string> = {
   da: "da",
 };
 
+// Open Graph wants language_TERRITORY codes.
+const OG_LOCALE: Record<Locale, string> = {
+  en: "en_US",
+  de: "de_DE",
+  es: "es_ES",
+  fr: "fr_FR",
+  zh: "zh_CN",
+  bn: "bn_BD",
+  ar: "ar_AR",
+  fi: "fi_FI",
+  da: "da_DK",
+};
+
 function pathFor(locale: Locale, path: string): string {
   const cleanPath = path === "/" ? "" : path;
   if (locale === DEFAULT_LOCALE) return cleanPath || "/";
   return `/${locale}${cleanPath}`;
-}
-
-export function buildAlternates(path: string) {
-  const languages: Record<string, string> = {};
-  for (const l of LOCALES) {
-    languages[HTML_LANG[l]] = pathFor(l, path);
-  }
-  languages["x-default"] = pathFor(DEFAULT_LOCALE, path);
-  return {
-    canonical: pathFor(DEFAULT_LOCALE === DEFAULT_LOCALE ? DEFAULT_LOCALE : DEFAULT_LOCALE, path),
-    languages,
-  };
 }
 
 interface PageMeta {
@@ -36,15 +37,28 @@ interface PageMeta {
   description: string;
 }
 
+export const OG_IMAGE = {
+  url: "/og.png",
+  width: 1200,
+  height: 630,
+  alt: "Irteza Asad Rizvi - Senior Full-Stack & AI Automation Engineer",
+};
+
+interface MetaOptions {
+  type?: "website" | "profile";
+  /** Page exists in English only (case studies, articles): no locale hreflang. */
+  englishOnly?: boolean;
+}
+
 export function buildMetadata(
   locale: Locale,
   path: string,
   meta: PageMeta,
-  type: "website" | "profile" = "website",
+  { type = "website", englishOnly = false }: MetaOptions = {},
 ): Metadata {
   const canonical = pathFor(locale, path);
   const languages: Record<string, string> = {};
-  for (const l of LOCALES) {
+  for (const l of englishOnly ? [DEFAULT_LOCALE] : LOCALES) {
     languages[HTML_LANG[l]] = pathFor(l, path);
   }
   languages["x-default"] = pathFor(DEFAULT_LOCALE, path);
@@ -57,11 +71,15 @@ export function buildMetadata(
       description: meta.description,
       url: canonical,
       type,
-      locale: HTML_LANG[locale],
+      locale: OG_LOCALE[locale],
+      siteName: "Irteza Asad Rizvi",
+      images: [OG_IMAGE],
     },
     twitter: {
+      card: "summary_large_image",
       title: meta.title,
       description: meta.description,
+      images: [OG_IMAGE.url],
     },
   };
 }

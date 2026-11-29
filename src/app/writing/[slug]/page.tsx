@@ -6,13 +6,14 @@ import Footer from "@/components/Footer";
 import Breadcrumb from "@/components/Breadcrumb";
 import Reveal from "@/components/Reveal";
 import { nativePosts, nativePostSlugs } from "@/data/en/posts";
-import { buildMetadata } from "@/lib/metadata";
+import { buildMetadata, OG_IMAGE } from "@/lib/metadata";
 import { getHeadings, getPostMarkdown, getReadingMinutes } from "@/lib/article";
 import ArticleBody from "@/components/article/ArticleBody";
 import ReadingProgress from "@/components/article/ReadingProgress";
 import TableOfContents from "@/components/article/TableOfContents";
 
 const SITE_URL = "https://irtezaasadrizvi.github.io";
+const AUTHOR = "Irteza Asad Rizvi";
 
 export function generateStaticParams() {
   return nativePostSlugs.map((slug) => ({ slug }));
@@ -26,10 +27,28 @@ export async function generateMetadata({
   const { slug } = await params;
   const post = nativePosts[slug];
   if (!post) return {};
-  return buildMetadata("en", `/writing/${slug}`, {
-    title: post.metaTitle,
-    description: post.metaDescription,
-  });
+  const path = `/writing/${slug}`;
+  const base = buildMetadata(
+    "en",
+    path,
+    { title: post.metaTitle, description: post.metaDescription },
+    { englishOnly: true },
+  );
+  const published = new Date(post.date).toISOString();
+  return {
+    ...base,
+    keywords: post.keywords,
+    authors: [{ name: AUTHOR, url: SITE_URL }],
+    openGraph: {
+      ...base.openGraph,
+      type: "article",
+      publishedTime: published,
+      modifiedTime: published,
+      authors: [AUTHOR],
+      section: post.category,
+      tags: post.keywords,
+    },
+  };
 }
 
 export default async function NativePostPage({
@@ -54,6 +73,10 @@ export default async function NativePostPage({
     datePublished: new Date(post.date).toISOString(),
     dateModified: new Date(post.date).toISOString(),
     articleSection: post.category,
+    keywords: post.keywords?.join(", "),
+    wordCount: markdown.split(/\s+/).filter(Boolean).length,
+    timeRequired: `PT${minutes}M`,
+    image: `${SITE_URL}${OG_IMAGE.url}`,
     inLanguage: "en",
     isAccessibleForFree: true,
     author: {
@@ -71,6 +94,7 @@ export default async function NativePostPage({
       "@id": `${SITE_URL}/writing/${slug}`,
     },
   };
+
 
   return (
     <>

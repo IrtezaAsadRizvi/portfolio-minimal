@@ -7,7 +7,7 @@ export const metadata: Metadata = buildMetadata(
   "en",
   "/about",
   getContent("en").about.meta,
-  "profile",
+  { type: "profile" },
 );
 
 export default function About() {

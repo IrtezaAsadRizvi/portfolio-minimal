@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { LOCALES, DEFAULT_LOCALE } from "@/lib/i18n";
 import { caseStudySlugs } from "@/data/en/case-studies";
-import { nativePostSlugs } from "@/data/en/posts";
+import { nativePostsList } from "@/data/en/posts";
 
 export const dynamic = "force-static";
 
@@ -25,7 +25,6 @@ function pathFor(locale: string, path: string): string {
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
   const pages = [
     { path: "/", priority: 1.0, changeFrequency: "weekly" as const },
     { path: "/about", priority: 0.9, changeFrequency: "monthly" as const },
@@ -46,7 +45,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const l of LOCALES) {
       entries.push({
         url: `${SITE_URL}${pathFor(l, path)}`,
-        lastModified: now,
         changeFrequency,
         priority: l === DEFAULT_LOCALE ? priority : Math.max(0.3, priority - 0.2),
         alternates: { languages },
@@ -57,16 +55,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const slug of caseStudySlugs) {
     entries.push({
       url: `${SITE_URL}/projects/${slug}`,
-      lastModified: now,
       changeFrequency: "monthly",
       priority: 0.85,
     });
   }
 
-  for (const slug of nativePostSlugs) {
+  // Real publish dates; a fresh timestamp on every build teaches Google to ignore lastmod.
+  for (const post of nativePostsList) {
     entries.push({
-      url: `${SITE_URL}/writing/${slug}`,
-      lastModified: now,
+      url: `${SITE_URL}/writing/${post.slug}`,
+      lastModified: new Date(post.date),
       changeFrequency: "monthly",
       priority: 0.8,
     });

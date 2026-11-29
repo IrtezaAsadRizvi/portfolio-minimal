@@ -15,7 +15,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   if (!isLocale(locale)) return {};
-  return buildMetadata(locale, "/about", getContent(locale).about.meta, "profile");
+  return buildMetadata(locale, "/about", getContent(locale).about.meta, { type: "profile" });
 }
 
 export default async function About({

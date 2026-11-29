@@ -1,68 +1,68 @@
 {
   "meta": {
-    "title": "Full-Stack Web Engineering, Nuxt, Next.js & Node",
-    "description": "Senior full-stack web engineer with 7+ years shipping production web products end-to-end - Nuxt 3, Next.js, React, Vue, Node / Express, and the AWS + Docker delivery pipeline behind them."
+    "title": "全栈 Web 开发:Nuxt、Next.js、Node",
+    "description": "资深全栈 Web 工程师,7 年以上生产级 Web 产品交付经验,擅长用 Next.js、Nuxt、React、Vue 与 Node.js 构建全栈应用。"
   },
   "hero": {
-    "title": "Full-Stack Web Engineering",
-    "description": "7+ years shipping production web products end-to-end in TypeScript - Nuxt 3 and Next.js on the front, Node / Express on the back, and the AWS + Docker delivery pipeline tying it together. This page tracks the web engineering work itself: typed boundaries from DB to UI, component patterns that hold up as features pile on, and the freelance and open-source builds along the way."
+    "title": "全栈 Web 工程",
+    "description": "7 年以上用 TypeScript 端到端交付生产级 Web 产品的经验 - 前端用 Nuxt 3 和 Next.js,后端用 Node / Express,再由 AWS + Docker 交付流水线把整体串联起来。这个页面记录的是 Web 工程本身:从数据库到 UI 的类型化边界、随着功能不断叠加依然稳固的组件模式,以及一路走来的外包项目和开源作品。"
   },
   "currentFocus": {
-    "sectionTitle": "Current Focus",
+    "sectionTitle": "当前重点",
     "items": [
-      "Type-safe API boundaries from DB to UI in TypeScript",
-      "Nuxt 3 / Vue 3 and Next.js / React component patterns at scale",
-      "Node / Express services with WebSocket real-time delivery",
-      "AWS, Docker, Kubernetes, and Jenkins CI/CD pipelines",
-      "Production observability with Sentry, Google Analytics, and Amplitude"
+      "用 TypeScript 构建从数据库到 UI 的类型安全 API 边界",
+      "大规模场景下的 Nuxt 3 / Vue 3 与 Next.js / React 组件模式",
+      "基于 WebSocket 实时推送的 Node / Express 服务",
+      "AWS、Docker、Kubernetes 与 Jenkins CI/CD 流水线",
+      "借助 Sentry、Google Analytics 和 Amplitude 实现生产环境可观测性"
     ]
   },
   "toolsAndExperiments": {
-    "sectionTitle": "Selected Work",
+    "sectionTitle": "精选作品",
     "tools": [
       {
         "name": "FreeConvert",
-        "status": "Production · Nuxt 3 + Node",
-        "description": "One of the top-ranked SaaS platforms for online file conversion, compression, and transcoding. Frontend in Nuxt 3, backend services in Node / Express, real-time progress over WebSocket, deployed on AWS + Kubernetes + Cloudflare. Millions of conversions a month.",
+        "status": "生产环境 · Nuxt 3 + Node",
+        "description": "在线文件转换、压缩与转码领域排名靠前的 SaaS 平台之一。前端基于 Nuxt 3,后端服务采用 Node / Express,通过 WebSocket 实时显示进度,部署在 AWS + Kubernetes + Cloudflare 上。每月处理数百万次转换。",
         "github_url": "https://www.freeconvert.com"
       },
       {
         "name": "ProPDF",
-        "status": "Production · Nuxt + PDF Editor",
-        "description": "An in-browser PDF editor shipped as a new SaaS product in the TransMedia suite. Set up the Jenkins + Docker CI/CD pipeline from scratch and built the feature-rich editing surface end-to-end.",
+        "status": "生产环境 · Nuxt + PDF 编辑器",
+        "description": "一款浏览器内 PDF 编辑器,作为 TransMedia 产品线中的全新 SaaS 产品上线。我从零搭建了 Jenkins + Docker CI/CD 流水线,并端到端实现了功能丰富的编辑界面。",
         "github_url": "https://www.propdf.com"
       },
       {
         "name": "EnviroConfig",
-        "status": "Open Source · Node Package",
-        "description": "Env-config and schema validation for Node. Catches misconfigured deployments at boot so production never gets surprised by a missing key. Multi-environment defaults baked in.",
+        "status": "开源 · Node 包",
+        "description": "面向 Node 的环境配置与 schema 校验工具。在启动阶段就能发现配置错误的部署,生产环境再也不会因为缺少某个配置项而出意外。内置多环境默认值。",
         "github_url": "https://github.com/IrtezaAsadRizvi/EnviroConfig"
       },
       {
         "name": "node-express-rate-limiter",
-        "status": "Open Source · NPM Package",
-        "description": "An Express.js rate-limiting middleware with customizable rules, IP whitelisting, Redis-backed counters, and burst handling. Built for real production traffic, not just demos.",
+        "status": "开源 · NPM 包",
+        "description": "一个 Express.js 限流中间件,支持自定义规则、IP 白名单、基于 Redis 的计数器以及突发流量处理。为真实的生产流量而设计,而不只是演示。",
         "github_url": "https://github.com/IrtezaAsadRizvi/node-express-rate-limiter"
       },
       {
         "name": "vue3-counter",
-        "status": "Open Source · Vue Component",
-        "description": "A highly customizable numeric counter component for Vue 3 with flexible layouts, styling options, and full TypeScript support. Small surface area, real ergonomics.",
+        "status": "开源 · Vue 组件",
+        "description": "一个高度可定制的 Vue 3 数字计数器组件,支持灵活布局、多种样式选项和完整的 TypeScript 类型。接口小巧,用起来顺手。",
         "github_url": "https://github.com/IrtezaAsadRizvi/vue3-counter"
       },
       {
         "name": "ProPassword",
-        "status": "Open Source · Next.js App",
-        "description": "A privacy-first, client-side password generator with phrase-based generation, entropy analysis, and multi-language support. Built with Next.js, TypeScript, Redux Toolkit, and Tailwind.",
+        "status": "开源 · Next.js 应用",
+        "description": "一款隐私优先、完全在客户端运行的密码生成器,支持基于短语的生成、熵值分析和多语言。使用 Next.js、TypeScript、Redux Toolkit 和 Tailwind 构建。",
         "github_url": "https://github.com/IrtezaAsadRizvi/pro-password"
       }
     ]
   },
   "training": {
-    "sectionTitle": "Training & Awards"
+    "sectionTitle": "培训与奖项"
   },
   "writings": {
-    "sectionTitle": "Writing on Web Engineering",
+    "sectionTitle": "Web 工程相关文章",
     "filterCategories": ["Engineering", "DevOps"]
   },
   "codeBlock": {

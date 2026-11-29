@@ -2,12 +2,11 @@ import { ImageResponse } from "next/og";
 
 export const dynamic = "force-static";
 
-export const alt =
-  "Irteza Asad Rizvi - Senior Full-Stack & AI Automation Engineer";
-export const size = { width: 1200, height: 630 };
-export const contentType = "image/png";
+// Served as a real /og.png file. GitHub Pages sends extensionless files
+// as application/octet-stream, which social crawlers can reject.
+const size = { width: 1200, height: 630 };
 
-export default async function OGImage() {
+export function GET() {
   return new ImageResponse(
     (
       <div

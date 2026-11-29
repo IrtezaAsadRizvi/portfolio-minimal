@@ -18,9 +18,9 @@ const STUDIES: CaseStudy[] = [
   {
     slug: "nip",
     title: "nip - A Local-First ReAct Code Agent",
-    metaTitle: "nip: Local-First ReAct Code Agent on Ollama",
+    metaTitle: "nip: Local-First Code Agent on Ollama",
     metaDescription:
-      "nip is an open-source local-first CLI code agent powered by Gemma on Ollama. A tight ReAct loop with schema-validated tool calls, no cloud, no vendor lock-in. Notes on why I built it and what it taught me.",
+      "nip is an open-source, local-first CLI code agent powered by Gemma on Ollama: a tight ReAct loop with schema-validated tool calls and no cloud.",
     tagline: "Open-source CLI · ReAct agent · Ollama / Gemma",
     githubUrl: "https://github.com/IrtezaAsadRizvi/nip",
     intro:
@@ -52,9 +52,9 @@ const STUDIES: CaseStudy[] = [
   {
     slug: "claude-human-review",
     title: "claude-human-review - Plain-English Diff Narration for Claude Code",
-    metaTitle: "claude-human-review: Plain-English Diff Narration for Claude Code",
+    metaTitle: "claude-human-review: Claude Code Plugin",
     metaDescription:
-      "claude-human-review is an open-source Claude Code plugin that narrates every edit the agent makes in plain English so you can approve or undo with full context. Notes on the build and why diff hunts are the wrong review surface.",
+      "An open-source Claude Code plugin that explains every edit in plain English so you can approve or undo it with full context, instead of hunting through diffs.",
     tagline: "Claude Code plugin · Open source · Human-in-the-loop",
     githubUrl: "https://github.com/IrtezaAsadRizvi/claude-human-review",
     intro:
@@ -85,10 +85,9 @@ const STUDIES: CaseStudy[] = [
   {
     slug: "article-writing-skills",
     title: "article-writing-skills - A Style-Transfer Library for LLM Writing",
-    metaTitle:
-      "article-writing-skills: Voice & Style Skills for Claude, ChatGPT and Gemini",
+    metaTitle: "article-writing-skills: AI Writing Styles",
     metaDescription:
-      "An open-source collection of writing prompts and Claude skills modeled on the voices of well-known engineers and researchers. Works with Claude Code, ChatGPT, Gemini, and any LLM - a public testbed for prompt-based style transfer.",
+      "Open-source writing prompts and Claude skills modeled on well-known engineers' voices. Works with Claude Code, ChatGPT, Gemini and any LLM.",
     tagline: "Claude Skills · Prompt library · Style transfer",
     githubUrl: "https://github.com/IrtezaAsadRizvi/article-writing-skills",
     intro:
@@ -119,9 +118,9 @@ const STUDIES: CaseStudy[] = [
   {
     slug: "mern-mcp",
     title: "MERN MCP - Full-Stack CRUD Scaffolding for AI Agents",
-    metaTitle: "MERN MCP: A Model Context Protocol Server for Full-Stack CRUD",
+    metaTitle: "MERN MCP: MCP Server for Full-Stack CRUD",
     metaDescription:
-      "MERN MCP is an open-source Model Context Protocol server that automates full-stack CRUD scaffolding for MERN apps - Mongoose models, Express routes, React components - with a preview-before-apply workflow that keeps the agent on a leash.",
+      "An open-source Model Context Protocol server that scaffolds MERN CRUD (Mongoose models, Express routes, React components) with a preview-before-apply workflow.",
     tagline: "MCP server · Open source · Full-stack scaffolding",
     githubUrl: "https://github.com/IrtezaAsadRizvi/mern-mcp",
     intro:
@@ -152,9 +151,9 @@ const STUDIES: CaseStudy[] = [
   {
     slug: "bg-remover-ai",
     title: "BG Remover AI - Browser-Native ML for Background Removal",
-    metaTitle: "BG Remover AI: ONNX Runtime Background Removal in the Browser",
+    metaTitle: "BG Remover AI: In-Browser Background Removal",
     metaDescription:
-      "BG Remover AI is a fast, private, serverless background removal tool that runs entirely in the browser via ONNX models. No uploads, no tracking - a worked example of how much real ML can ship to the client in 2026.",
+      "A fast, private background remover that runs entirely in your browser with ONNX models. No uploads, no tracking, no server: real ML shipped to the client.",
     tagline: "Browser ML · ONNX Runtime · Privacy-first",
     githubUrl: "https://github.com/IrtezaAsadRizvi/bg-remover-ai",
     intro:
@@ -185,9 +184,9 @@ const STUDIES: CaseStudy[] = [
   {
     slug: "mars-snap",
     title: "Mars Snap - A Procedural Mars Landscape Generator",
-    metaTitle: "Mars Snap: WebGL Shader-Driven Procedural Mars Landscapes",
+    metaTitle: "Mars Snap: Procedural Mars in WebGL",
     metaDescription:
-      "Mars Snap is a shader-driven procedural Mars landscape generator with atmosphere, fog, shadows, and filmic lighting. Built with WebGL, GLSL, and regl - exports wallpaper-quality PNGs.",
+      "A shader-driven procedural Mars landscape generator with atmosphere, fog, shadows and filmic lighting. Built with WebGL, GLSL and regl; exports PNG wallpapers.",
     tagline: "WebGL · GLSL · Procedural graphics",
     githubUrl: "https://github.com/IrtezaAsadRizvi/mars-snap",
     intro:

@@ -15,6 +15,8 @@ export interface NativePost {
   dateLabel: string;
   excerpt: string;
   tldr: string[];
+  /** Search keywords for meta tags and structured data. */
+  keywords?: string[];
   /** Plain-text sections (older posts). */
   sections?: PostSection[];
   /** Markdown file in src/content/writing (newer posts). */
@@ -23,11 +25,40 @@ export interface NativePost {
 
 const POSTS: NativePost[] = [
   {
+    slug: "how-to-choose-the-right-ai-tool",
+    title: "How to Choose the Right AI Tool: A 5-Minute Guide for Founders",
+    metaTitle: "How to Choose the Right AI Tool in 5 Minutes",
+    metaDescription:
+      "A simple way for entrepreneurs and small businesses to choose the right AI tool: start from the job, use a free directory of 341 AI tools, and test it in a week.",
+    category: "AI",
+    date: "2026-11-29",
+    dateLabel: "NOV 2026",
+    excerpt:
+      "A founder friend had fourteen tabs of \"best AI tools\" lists open and still hadn't picked one. The fix isn't a better ranking. It's starting from the job you need done, and a five minute routine that gets anyone from \"I need help with X\" to a tool they actually use.",
+    keywords: [
+      "how to choose an AI tool",
+      "best AI tools for entrepreneurs",
+      "AI tools for small business",
+      "AI tools for founders",
+      "AI tools directory",
+      "AI tools by use case",
+      "ChatGPT vs Claude vs Gemini",
+      "AI Megalist",
+    ],
+    tldr: [
+      "Write the job as one \"I want to...\" sentence before you look at any tools.",
+      "Look it up by job, not brand: AI Megalist's Quick find, your role's stack, or the full index of 341 tools.",
+      "Take the default pick, then check budget, privacy and where you already work.",
+      "Read the Gotchas before paying, and trial one tool per week on a real task.",
+    ],
+    bodyFile: "how-to-choose-the-right-ai-tool.md",
+  },
+  {
     slug: "mcp-server-context-window",
     title: "Your MCP Server Is Eating Your Context Window",
     metaTitle: "Your MCP Server Is Eating Your Context Window",
     metaDescription:
-      "Every tool from every connected MCP server gets described to the model on every turn. Where those tokens go, a 60 line TypeScript script to measure your own tool tax, and the fixes ranked from five minutes of work to a rearchitecture.",
+      "Every connected MCP tool is described to the model on every turn. Where those tokens go, a TypeScript script to measure your tool tax, and fixes ranked by effort.",
     category: "AI",
     date: "2026-11-11",
     dateLabel: "NOV 2026",
@@ -39,10 +70,9 @@ const POSTS: NativePost[] = [
   {
     slug: "ai-enabled-web-development",
     title: "AI-enabled web development: notes from a year of shipping it",
-    metaTitle:
-      "AI-enabled web development: notes from a year of shipping it",
+    metaTitle: "AI-Enabled Web Development in Practice",
     metaDescription:
-      "Notes on what 'AI-enabled web development' actually means in 2026, written from inside it: local-first LLM agents, Claude Code plugins, MCP servers, browser-native ML, and what I think the senior full-stack engineer's job actually is now.",
+      "What AI-enabled web development means in 2026: local-first LLM agents, Claude Code plugins, MCP servers, browser-native ML, and the senior engineer's role.",
     category: "AI",
     date: "2026-05-03",
     dateLabel: "MAY 2026",

@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Instrument_Serif, Sora, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import { OG_IMAGE } from "@/lib/metadata";
 
 const instrumentSerif = Instrument_Serif({
   weight: "400",
@@ -44,9 +45,6 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
-  alternates: {
-    canonical: SITE_URL,
-  },
   openGraph: {
     type: "website",
     locale: "en_US",
@@ -54,21 +52,14 @@ export const metadata: Metadata = {
     siteName: "Irteza Asad Rizvi",
     title: DEFAULT_TITLE,
     description: DEFAULT_DESCRIPTION,
-    images: [
-      {
-        url: "/logo.png",
-        width: 512,
-        height: 512,
-        alt: "Irteza Asad Rizvi",
-      },
-    ],
+    images: [OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     title: DEFAULT_TITLE,
     description: DEFAULT_DESCRIPTION,
     creator: "@IrtezaAsad",
-    images: ["/logo.png"],
+    images: [OG_IMAGE.url],
   },
   robots: {
     index: true,

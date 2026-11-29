@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Blogi: Engineering-, AI- ja tietoturva-syväluotaukset",
-    "description": "Teknisiä syväluotauksia Node.js:n sisäisestä toiminnasta, AI- ja LLM-engineeringistä, adversariaalisesta koneoppimisesta, DevOpsista ja web-tietoturvasta - julkaistu Mediumissa ja Dev.to:ssa."
+    "title": "Blogi: AI, engineering & tietoturva",
+    "description": "Teknisiä syväluotauksia Node.js:n sisuksista, AI- ja LLM-engineeringistä, adversariaalisesta ML:stä, DevOpsista ja tietoturvasta - Mediumissa ja Dev.to:ssa."
   },
   "header": {
     "title": "Kirjoituksia tekoälystä, engineeringistä ja tietoturvasta",
@@ -15,6 +15,13 @@
     { "key": "DevOps", "label": "DevOps" }
   ],
   "posts": [
+    {
+      "title": "How to Choose the Right AI Tool: A 5-Minute Guide for Founders",
+      "excerpt": "A founder friend had fourteen tabs of \"best AI tools\" lists open and still hadn't picked one. The fix isn't a better ranking. It's starting from the job you need done, and a five minute routine that gets anyone from \"I need help with X\" to a tool they actually use.",
+      "category": "AI",
+      "date": "NOV 2026",
+      "href": "/writing/how-to-choose-the-right-ai-tool"
+    },
     {
       "title": "Your MCP Server Is Eating Your Context Window",
       "excerpt": "I connected a handful of MCP servers to my agent, typed \"hi\", and paid for tens of thousands of tokens before the model said a word. Nothing was broken. That is just what MCP does by default: every tool from every connected server gets described to the model, in full, on every single turn.",

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Irteza Asad Rizvi - Senior Full-Stack- & AI-automatiseringsingeniør",
-    "description": "Senior full-stack-ingeniør og ekspert i AI-automatisering. Jeg leverer produktionsklare websystemer med Next.js, Node.js og MERN-stakken, og bygger LLM-drevne agenter, Claude Code-plugins og MCP-servere, der automatiserer ægte engineering-workflows."
+    "title": "Irteza Asad Rizvi - Full-Stack & AI-automatiseringsingeniør",
+    "description": "Senior full-stack-ingeniør og ekspert i AI-automatisering. Jeg bygger webapps med Next.js, Node.js og MERN, LLM-agenter, Claude Code-plugins og MCP-servere."
   },
   "navigation": {
     "logo": "Irteza",
@@ -36,6 +36,11 @@
     "sectionTitle": "Seneste indlæg",
     "posts": [
       {
+        "title": "How to Choose the Right AI Tool: A 5-Minute Guide for Founders",
+        "date": "NOV 2026",
+        "href": "/writing/how-to-choose-the-right-ai-tool"
+      },
+      {
         "title": "Your MCP Server Is Eating Your Context Window",
         "date": "NOV 2026",
         "href": "/writing/mcp-server-context-window"
@@ -59,11 +64,6 @@
         "title": "How Node.js Handles 10,000 Requests",
         "date": "MAR 2026",
         "href": "https://blog.devops.dev/how-node-js-handles-10000-requests-61911c846d45"
-      },
-      {
-        "title": "When Your VPS Gets Hacked: Finding a Miner on Our Server",
-        "date": "DEC 2025",
-        "href": "https://blog.cubed.run/when-your-vps-gets-hacked-how-i-found-a-miner-running-on-our-server-65771b3f532c"
       }
     ]
   },

@@ -1,4 +1,5 @@
 import { getContent } from "@/lib/i18n";
+import { nativePosts } from "@/data/en/posts";
 
 const writing = getContent("en").writing;
 
@@ -33,7 +34,14 @@ function escapeXml(s: string): string {
 
 export async function GET() {
   const items = [...writing.posts]
-    .map((post) => ({ ...post, _date: parsePostDate(post.date) }))
+    .map((post) => ({
+      ...post,
+      // Feed readers need absolute links; native posts use site-relative hrefs.
+      href: post.href.startsWith("/") ? `${SITE_URL}${post.href}` : post.href,
+      _date: nativePosts[post.href.replace("/writing/", "")]
+        ? new Date(nativePosts[post.href.replace("/writing/", "")].date)
+        : parsePostDate(post.date),
+    }))
     .sort((a, b) => b._date.getTime() - a._date.getTime());
 
   const buildDate = items[0]?._date ?? new Date();

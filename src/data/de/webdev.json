@@ -1,69 +1,72 @@
 {
   "meta": {
-    "title": "Full-Stack Web Engineering, Nuxt, Next.js & Node",
-    "description": "Senior full-stack web engineer with 7+ years shipping production web products end-to-end - Nuxt 3, Next.js, React, Vue, Node / Express, and the AWS + Docker delivery pipeline behind them."
+    "title": "Full-Stack-Webentwickler: Nuxt, Next.js, Node",
+    "description": "Senior Full-Stack-Webentwickler mit über 7 Jahren Erfahrung: Web-Produkte mit Next.js, Nuxt, React, Vue und Node.js, ausgeliefert über AWS und Docker."
   },
   "hero": {
-    "title": "Full-Stack Web Engineering",
-    "description": "7+ years shipping production web products end-to-end in TypeScript - Nuxt 3 and Next.js on the front, Node / Express on the back, and the AWS + Docker delivery pipeline tying it together. This page tracks the web engineering work itself: typed boundaries from DB to UI, component patterns that hold up as features pile on, and the freelance and open-source builds along the way."
+    "title": "Full-Stack-Webentwicklung",
+    "description": "Seit über 7 Jahren liefere ich Web-Produkte Ende-zu-Ende in TypeScript aus - Nuxt 3 und Next.js im Frontend, Node / Express im Backend und eine AWS- und Docker-Pipeline, die alles zusammenhält. Auf dieser Seite geht es um die eigentliche Web-Engineering-Arbeit: typisierte Schnittstellen von der Datenbank bis zur UI, Komponentenmuster, die auch bei wachsendem Funktionsumfang tragen, und die Freelance- und Open-Source-Projekte, die dabei entstanden sind."
   },
   "currentFocus": {
-    "sectionTitle": "Current Focus",
+    "sectionTitle": "Aktueller Fokus",
     "items": [
-      "Type-safe API boundaries from DB to UI in TypeScript",
-      "Nuxt 3 / Vue 3 and Next.js / React component patterns at scale",
-      "Node / Express services with WebSocket real-time delivery",
-      "AWS, Docker, Kubernetes, and Jenkins CI/CD pipelines",
-      "Production observability with Sentry, Google Analytics, and Amplitude"
+      "Typsichere API-Schnittstellen von der Datenbank bis zur UI in TypeScript",
+      "Skalierbare Komponentenmuster mit Nuxt 3 / Vue 3 und Next.js / React",
+      "Node- / Express-Services mit Echtzeit-Übertragung per WebSocket",
+      "CI/CD-Pipelines mit AWS, Docker, Kubernetes und Jenkins",
+      "Observability in Produktion mit Sentry, Google Analytics und Amplitude"
     ]
   },
   "toolsAndExperiments": {
-    "sectionTitle": "Selected Work",
+    "sectionTitle": "Ausgewählte Projekte",
     "tools": [
       {
         "name": "FreeConvert",
-        "status": "Production · Nuxt 3 + Node",
-        "description": "One of the top-ranked SaaS platforms for online file conversion, compression, and transcoding. Frontend in Nuxt 3, backend services in Node / Express, real-time progress over WebSocket, deployed on AWS + Kubernetes + Cloudflare. Millions of conversions a month.",
+        "status": "Produktion · Nuxt 3 + Node",
+        "description": "Eine der führenden SaaS-Plattformen für Online-Dateikonvertierung, -Komprimierung und -Transcoding. Frontend in Nuxt 3, Backend-Services in Node / Express, Fortschrittsanzeige in Echtzeit per WebSocket, betrieben auf AWS, Kubernetes und Cloudflare. Millionen Konvertierungen pro Monat.",
         "github_url": "https://www.freeconvert.com"
       },
       {
         "name": "ProPDF",
-        "status": "Production · Nuxt + PDF Editor",
-        "description": "An in-browser PDF editor shipped as a new SaaS product in the TransMedia suite. Set up the Jenkins + Docker CI/CD pipeline from scratch and built the feature-rich editing surface end-to-end.",
+        "status": "Produktion · Nuxt + PDF-Editor",
+        "description": "Ein PDF-Editor im Browser, gestartet als neues SaaS-Produkt im TransMedia-Portfolio. Ich habe die Jenkins- und Docker-CI/CD-Pipeline von Grund auf aufgesetzt und die funktionsreiche Bearbeitungsoberfläche Ende-zu-Ende entwickelt.",
         "github_url": "https://www.propdf.com"
       },
       {
         "name": "EnviroConfig",
-        "status": "Open Source · Node Package",
-        "description": "Env-config and schema validation for Node. Catches misconfigured deployments at boot so production never gets surprised by a missing key. Multi-environment defaults baked in.",
+        "status": "Open Source · Node-Paket",
+        "description": "Env-Konfiguration und Schema-Validierung für Node. Fehlkonfigurierte Deployments fallen schon beim Start auf, sodass ein fehlender Schlüssel in Produktion keine böse Überraschung mehr ist. Standardwerte für mehrere Umgebungen inklusive.",
         "github_url": "https://github.com/IrtezaAsadRizvi/EnviroConfig"
       },
       {
         "name": "node-express-rate-limiter",
-        "status": "Open Source · NPM Package",
-        "description": "An Express.js rate-limiting middleware with customizable rules, IP whitelisting, Redis-backed counters, and burst handling. Built for real production traffic, not just demos.",
+        "status": "Open Source · NPM-Paket",
+        "description": "Eine Rate-Limiting-Middleware für Express.js mit anpassbaren Regeln, IP-Whitelisting, Redis-basierten Zählern und Burst-Handling. Gebaut für echten Produktionstraffic, nicht nur für Demos.",
         "github_url": "https://github.com/IrtezaAsadRizvi/node-express-rate-limiter"
       },
       {
         "name": "vue3-counter",
-        "status": "Open Source · Vue Component",
-        "description": "A highly customizable numeric counter component for Vue 3 with flexible layouts, styling options, and full TypeScript support. Small surface area, real ergonomics.",
+        "status": "Open Source · Vue-Komponente",
+        "description": "Eine flexibel anpassbare Zähler-Komponente für Vue 3 mit variablen Layouts, Styling-Optionen und vollständiger TypeScript-Unterstützung. Schlanke API, angenehm in der Nutzung.",
         "github_url": "https://github.com/IrtezaAsadRizvi/vue3-counter"
       },
       {
         "name": "ProPassword",
-        "status": "Open Source · Next.js App",
-        "description": "A privacy-first, client-side password generator with phrase-based generation, entropy analysis, and multi-language support. Built with Next.js, TypeScript, Redux Toolkit, and Tailwind.",
+        "status": "Open Source · Next.js-App",
+        "description": "Ein clientseitiger Passwortgenerator mit Fokus auf Datenschutz: Passphrasen-Generierung, Entropie-Analyse und Mehrsprachigkeit. Gebaut mit Next.js, TypeScript, Redux Toolkit und Tailwind.",
         "github_url": "https://github.com/IrtezaAsadRizvi/pro-password"
       }
     ]
   },
   "training": {
-    "sectionTitle": "Training & Awards"
+    "sectionTitle": "Weiterbildung & Auszeichnungen"
   },
   "writings": {
-    "sectionTitle": "Writing on Web Engineering",
-    "filterCategories": ["Engineering", "DevOps"]
+    "sectionTitle": "Artikel über Web-Engineering",
+    "filterCategories": [
+      "Engineering",
+      "DevOps"
+    ]
   },
   "codeBlock": {
     "filename": "deploy.sh",
