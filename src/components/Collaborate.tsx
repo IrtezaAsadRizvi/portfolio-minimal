@@ -2,7 +2,9 @@ import Link from "next/link";
 import { getContent, localePath, type Locale } from "@/lib/i18n";
 import Button from "./Button";
 import Icon from "./Icon";
-import ResumeSlide from "./ResumeSlide";
+import GamesSlide from "./GamesSlide";
+
+const GAMES = "https://irtezaasad.itch.io/";
 
 // The home page's sidebar: the offer, the two actions, and every place to find me.
 // On desktop it stays in view while the page scrolls.
@@ -18,10 +20,7 @@ export default function Collaborate({ locale }: { locale: Locale }) {
         <Button href={cta.primary.href} className="h-24! w-full text-xl!">
           {cta.primary.label}
         </Button>
-        <ResumeSlide
-          href={cta.secondary.href}
-          label={locale === "en" ? "Slide for Resume" : cta.secondary.label}
-        />
+        <GamesSlide href={GAMES} label="Play my games" />
       </div>
 
       <ul className="mt-9 border-t border-outline-variant/60">
