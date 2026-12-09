@@ -6,7 +6,7 @@
   "navigation": {
     "logo": "Irteza",
     "menuLabel": "菜单",
-    "availableForWork": "目前可接受工作",
+    "availableForWork": "可提供咨询",
     "links": [
       { "label": "首页", "href": "/" },
       { "label": "项目", "href": "/projects" },
@@ -97,7 +97,7 @@
     "sectionTitle": "合作",
     "description": "目前可接受新机会、专业咨询,或在 AI 驱动的产品上展开合作。",
     "cta": {
-      "primary": { "label": "雇用我", "href": "mailto:irtezaasad@gmail.com" },
+      "primary": { "label": "获取报价", "href": "mailto:irtezaasad@gmail.com?subject=Quote%20request&body=Hi%20Irteza%2C%0D%0A%0D%0AI%27d%20like%20a%20quote%20for%20a%20project.%0D%0A%0D%0AWhat%20I%20need%3A%20%0D%0ATimeline%3A%20%0D%0ABudget%20range%3A%20%0D%0A%0D%0AThanks%2C%0D%0A" },
       "secondary": { "label": "简历", "href": "https://drive.google.com/file/d/1T5AWxCU8wwYKg5wO8S1DaDPKEg06axfv/view?usp=sharing" }
     },
     "socials": [

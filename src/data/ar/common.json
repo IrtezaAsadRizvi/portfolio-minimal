@@ -6,7 +6,7 @@
   "navigation": {
     "logo": "Irteza",
     "menuLabel": "القائمة",
-    "availableForWork": "متاح للعمل",
+    "availableForWork": "متاح للاستشارات",
     "links": [
       { "label": "الرئيسية", "href": "/" },
       { "label": "المشاريع", "href": "/projects" },
@@ -97,7 +97,7 @@
     "sectionTitle": "للتعاون",
     "description": "متاح حالياً لفرص جديدة، أو استشارات متخصصة، أو التعاون على منتجات معتمدة على الذكاء الاصطناعي.",
     "cta": {
-      "primary": { "label": "تواصل معي", "href": "mailto:irtezaasad@gmail.com" },
+      "primary": { "label": "اطلب عرض سعر", "href": "mailto:irtezaasad@gmail.com?subject=Quote%20request&body=Hi%20Irteza%2C%0D%0A%0D%0AI%27d%20like%20a%20quote%20for%20a%20project.%0D%0A%0D%0AWhat%20I%20need%3A%20%0D%0ATimeline%3A%20%0D%0ABudget%20range%3A%20%0D%0A%0D%0AThanks%2C%0D%0A" },
       "secondary": { "label": "السيرة الذاتية", "href": "https://drive.google.com/file/d/1T5AWxCU8wwYKg5wO8S1DaDPKEg06axfv/view?usp=sharing" }
     },
     "socials": [

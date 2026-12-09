@@ -6,7 +6,7 @@
   "navigation": {
     "logo": "Irteza",
     "menuLabel": "Menu",
-    "availableForWork": "Available for work",
+    "availableForWork": "Available for Consultation",
     "links": [
       { "label": "Home", "href": "/" },
       { "label": "Projects", "href": "/projects" },
@@ -97,7 +97,7 @@
     "sectionTitle": "Collaborate",
     "description": "I'm currently open to new opportunities, specialized consulting, or collaborating on AI-driven products.",
     "cta": {
-      "primary": { "label": "Hire Me", "href": "mailto:irtezaasad@gmail.com" },
+      "primary": { "label": "Get Quote", "href": "mailto:irtezaasad@gmail.com?subject=Quote%20request&body=Hi%20Irteza%2C%0D%0A%0D%0AI%27d%20like%20a%20quote%20for%20a%20project.%0D%0A%0D%0AWhat%20I%20need%3A%20%0D%0ATimeline%3A%20%0D%0ABudget%20range%3A%20%0D%0A%0D%0AThanks%2C%0D%0A" },
       "secondary": { "label": "Resume", "href": "https://drive.google.com/file/d/1T5AWxCU8wwYKg5wO8S1DaDPKEg06axfv/view?usp=sharing" }
     },
     "socials": [

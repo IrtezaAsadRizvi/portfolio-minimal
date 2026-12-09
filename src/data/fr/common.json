@@ -6,7 +6,7 @@
   "navigation": {
     "logo": "Irteza",
     "menuLabel": "Menu",
-    "availableForWork": "Disponible pour des missions",
+    "availableForWork": "Disponible pour du conseil",
     "links": [
       { "label": "Accueil", "href": "/" },
       { "label": "Projets", "href": "/projects" },
@@ -97,7 +97,7 @@
     "sectionTitle": "Collaborer",
     "description": "Actuellement ouvert à de nouvelles opportunités, conseil spécialisé, ou collaboration sur des produits pilotés par l'IA.",
     "cta": {
-      "primary": { "label": "Me contacter", "href": "mailto:irtezaasad@gmail.com" },
+      "primary": { "label": "Demander un devis", "href": "mailto:irtezaasad@gmail.com?subject=Quote%20request&body=Hi%20Irteza%2C%0D%0A%0D%0AI%27d%20like%20a%20quote%20for%20a%20project.%0D%0A%0D%0AWhat%20I%20need%3A%20%0D%0ATimeline%3A%20%0D%0ABudget%20range%3A%20%0D%0A%0D%0AThanks%2C%0D%0A" },
       "secondary": { "label": "CV", "href": "https://drive.google.com/file/d/1T5AWxCU8wwYKg5wO8S1DaDPKEg06axfv/view?usp=sharing" }
     },
     "socials": [

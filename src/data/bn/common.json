@@ -6,7 +6,7 @@
   "navigation": {
     "logo": "Irteza",
     "menuLabel": "মেনু",
-    "availableForWork": "কাজের জন্য উপলব্ধ",
+    "availableForWork": "পরামর্শের জন্য উপলব্ধ",
     "links": [
       { "label": "হোম", "href": "/" },
       { "label": "প্রজেক্ট", "href": "/projects" },
@@ -97,7 +97,7 @@
     "sectionTitle": "সহযোগিতা",
     "description": "বর্তমানে নতুন সুযোগ, বিশেষায়িত কনসালটিং, অথবা AI-নির্ভর প্রোডাক্টে সহযোগিতার জন্য উন্মুক্ত।",
     "cta": {
-      "primary": { "label": "আমাকে নিয়োগ দিন", "href": "mailto:irtezaasad@gmail.com" },
+      "primary": { "label": "কোটেশন নিন", "href": "mailto:irtezaasad@gmail.com?subject=Quote%20request&body=Hi%20Irteza%2C%0D%0A%0D%0AI%27d%20like%20a%20quote%20for%20a%20project.%0D%0A%0D%0AWhat%20I%20need%3A%20%0D%0ATimeline%3A%20%0D%0ABudget%20range%3A%20%0D%0A%0D%0AThanks%2C%0D%0A" },
       "secondary": { "label": "জীবনবৃত্তান্ত", "href": "https://drive.google.com/file/d/1T5AWxCU8wwYKg5wO8S1DaDPKEg06axfv/view?usp=sharing" }
     },
     "socials": [
