@@ -4,7 +4,8 @@ import { notFound } from "next/navigation";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import Breadcrumb from "@/components/Breadcrumb";
-import Reveal from "@/components/Reveal";
+import Button from "@/components/Button";
+import Panel from "@/components/Panel";
 import { nativePosts, nativePostSlugs } from "@/data/en/posts";
 import { buildMetadata, OG_IMAGE } from "@/lib/metadata";
 import { getHeadings, getPostMarkdown, getReadingMinutes } from "@/lib/article";
@@ -119,96 +120,82 @@ export default async function NativePostPage({
       />
       <Navigation locale="en" />
       <ReadingProgress />
-      <main className="max-w-6xl mx-auto px-6 pt-16 pb-32">
-        <div className="xl:grid xl:grid-cols-[minmax(0,1fr)_15rem] xl:gap-16">
-          <article className="max-w-[42rem] mx-auto xl:mx-0 xl:ml-auto w-full">
-            <Reveal>
-              <header className="mb-14">
-                <div className="accent-rule mb-8" />
-                <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] uppercase tracking-[0.25em] text-on-surface-variant/80 font-mono mb-6">
-                  <span className="text-accent/90">{post.category}</span>
-                  <span aria-hidden className="text-outline">/</span>
-                  <time dateTime={post.date}>{post.dateLabel}</time>
-                  <span aria-hidden className="text-outline">/</span>
-                  <span>{minutes} min read</span>
-                </p>
-                <h1 className="text-[2.5rem] sm:text-5xl md:text-[3.5rem] text-primary tracking-tight leading-[1.08] mb-8 text-balance">
-                  {post.title}
-                </h1>
-                {/* Markdown posts render exactly as written, so no extra summary here. */}
-                {!post.bodyFile && (
-                  <p className="text-lg sm:text-xl text-on-surface-variant leading-relaxed text-pretty">
-                    {post.excerpt}
-                  </p>
-                )}
-                <p className="mt-8 pt-6 border-t border-outline-variant/30 text-sm text-on-surface-variant/80">
-                  By <span className="text-on-surface">{AUTHOR}</span>
-                </p>
-              </header>
-            </Reveal>
+      <main className="relative isolate pt-[calc(var(--nav)+72px)] pb-[var(--padt)]">
+        <div aria-hidden="true" className="ground" />
+        <div className="wrap xl:grid xl:grid-cols-[minmax(0,1fr)_15rem] xl:gap-16">
+          <article className="max-w-[42rem] mx-auto xl:mx-0 xl:ms-auto w-full">
+            <header className="mb-14">
+              <p className="label flex flex-wrap items-center gap-x-3 gap-y-1 mb-6 enter-item" style={{ animationDelay: "0ms" }}>
+                <span className="text-accent">{post.category}</span>
+                <span aria-hidden>·</span>
+                <time dateTime={post.date}>{post.dateLabel}</time>
+                <span aria-hidden>·</span>
+                <span>{minutes} min read</span>
+              </p>
+              <h1 className="text-h1 text-primary mb-8">
+                <span className="enter-mask">
+                  <span>{post.title}</span>
+                </span>
+              </h1>
+              {/* Markdown posts render exactly as written, so no extra summary here. */}
+              {!post.bodyFile && (
+                <p className="text-lead text-on-surface text-pretty enter-item">{post.excerpt}</p>
+              )}
+              <p
+                className="mt-8 pt-6 border-t border-outline-variant/60 text-sm text-on-surface-variant enter-item"
+                style={{ ["--i" as string]: 1 }}
+              >
+                By <span className="text-on-surface">{AUTHOR}</span>
+              </p>
+            </header>
 
             {post.cover && (
-              <Reveal delay={0.04}>
-                <figure className="mb-14 -mx-6 sm:mx-0">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={post.cover.src}
-                    alt={post.cover.alt}
-                    width={post.cover.width}
-                    height={post.cover.height}
-                    fetchPriority="high"
-                    className="w-full h-auto sm:rounded-sm border-y sm:border border-outline-variant/30"
-                  />
-                </figure>
-              </Reveal>
+              <figure className="mb-14 -mx-6 sm:mx-0">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={post.cover.src}
+                  alt={post.cover.alt}
+                  width={post.cover.width}
+                  height={post.cover.height}
+                  fetchPriority="high"
+                  className="w-full h-auto sm:rounded-(--r-md) border-y sm:border border-outline-variant/40"
+                />
+              </figure>
             )}
 
             {post.tldr.length > 0 && (
-              <Reveal delay={0.08}>
-                <aside className="mb-14 rounded-sm bg-surface-container-low/70 border border-outline-variant/30 p-6 sm:p-7">
-                  <p className="text-[10px] uppercase tracking-[0.3em] text-accent/90 font-mono mb-4">
-                    TL;DR
-                  </p>
-                  <ul className="space-y-3 text-[15px] text-on-surface/90 leading-relaxed">
-                    {post.tldr.map((line, i) => (
-                      <li key={i} className="flex gap-3">
-                        <span aria-hidden className="mt-[0.7em] h-1 w-1 shrink-0 rounded-full bg-accent/70" />
-                        <span>{line}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </aside>
-              </Reveal>
+              <Panel className="mb-14">
+              <aside className="p-6 sm:p-7">
+                <p className="label text-accent! mb-4">TL;DR</p>
+                <ul className="space-y-3 text-on-surface">
+                  {post.tldr.map((line, i) => (
+                    <li key={i} className="flex gap-3">
+                      <span aria-hidden className="mt-[0.7em] h-1 w-1 shrink-0 rounded-full bg-accent" />
+                      <span>{line}</span>
+                    </li>
+                  ))}
+                </ul>
+              </aside>
+              </Panel>
             )}
 
-            <Reveal delay={0.12}>
-              <ArticleBody markdown={markdown} />
-            </Reveal>
+            <ArticleBody markdown={markdown} />
 
-            <div className="mt-20 pt-10 border-t border-outline-variant/30 flex flex-wrap gap-x-8 gap-y-4 text-sm">
-              <Link
-                href="/writing"
-                className="text-on-surface-variant hover:text-accent transition-colors"
-              >
+            <div className="mt-20 pt-8 border-t border-outline-variant/60 flex flex-wrap items-center gap-x-8 gap-y-3">
+              <Link href="/writing" className="link inline-flex items-center h-11">
                 ← All writing
               </Link>
-              <Link
-                href="/projects"
-                className="text-on-surface-variant hover:text-accent transition-colors"
-              >
+              <Link href="/projects" className="link inline-flex items-center h-11">
                 See the projects →
               </Link>
-              <Link
-                href="/contact"
-                className="text-accent hover:text-primary transition-colors"
-              >
+              <Button href="/contact" className="ms-auto">
                 Hire me →
-              </Link>
+              </Button>
             </div>
           </article>
 
           <aside className="hidden xl:block">
-            <div className="sticky top-24 pt-2">
+            <div className="sticky top-[calc(var(--nav)+32px)]">
               <TableOfContents headings={headings} />
             </div>
           </aside>

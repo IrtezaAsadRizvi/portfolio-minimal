@@ -3,6 +3,7 @@
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { LOCALES, DEFAULT_LOCALE, type Locale } from "@/lib/i18n";
+import Icon from "./Icon";
 
 const LABELS: Record<Locale, string> = {
   en: "EN",
@@ -84,27 +85,27 @@ export default function LocaleSwitcher({ locale }: { locale: Locale }) {
   };
 
   return (
-    <div ref={ref} className="relative font-mono text-[10px] tracking-widest uppercase">
+    <div ref={ref} className="relative">
       <button
         type="button"
         onClick={() => setOpen((v) => !v)}
         aria-haspopup="listbox"
         aria-expanded={open}
-        className="flex items-center gap-1.5 text-on-surface-variant/80 hover:text-accent transition-colors"
+        aria-label={FULL_NAMES[locale]}
+        className="label flex items-center gap-1.5 h-11 hover:text-primary transition-colors duration-150"
       >
-        <span className="material-symbols-outlined !text-[14px]">language</span>
+        <Icon name="globe" size={16} />
         {LABELS[locale]}
-        <span
-          className="material-symbols-outlined !text-[14px] transition-transform"
-          style={{ transform: open ? "rotate(180deg)" : "rotate(0deg)" }}
-        >
-          expand_more
-        </span>
+        <Icon
+          name="chevronDown"
+          size={16}
+          className={`transition-transform duration-150 ${open ? "rotate-180" : ""}`}
+        />
       </button>
       {open && (
         <ul
           role="listbox"
-          className="absolute right-0 bottom-full mb-2 min-w-[140px] bg-surface border border-outline-variant/30 shadow-lg py-1"
+          className="absolute end-0 bottom-full mb-2 min-w-44 rounded-(--r-md) border border-outline-variant/60 bg-surface-container/85 backdrop-blur-xl p-1 shadow-lg shadow-black/20"
         >
           {LOCALES.map((l) => (
             <li key={l}>
@@ -113,14 +114,14 @@ export default function LocaleSwitcher({ locale }: { locale: Locale }) {
                 role="option"
                 aria-selected={l === locale}
                 onClick={() => handleSelect(l)}
-                className={`w-full text-left px-4 py-2 transition-colors flex items-center justify-between gap-4 ${
+                className={`w-full text-start text-sm h-10 px-3 rounded-(--r-sm) transition-colors duration-150 flex items-center justify-between gap-4 ${
                   l === locale
-                    ? "text-accent"
-                    : "text-on-surface-variant/80 hover:text-primary hover:bg-surface-container-low"
+                    ? "text-accent bg-surface-container-high/70"
+                    : "text-on-surface hover:text-primary hover:bg-surface-container-high/70"
                 }`}
               >
                 <span>{FULL_NAMES[l]}</span>
-                <span className="text-[9px] opacity-70">{LABELS[l]}</span>
+                <span className="label">{LABELS[l]}</span>
               </button>
             </li>
           ))}

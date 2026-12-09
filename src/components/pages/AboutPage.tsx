@@ -19,7 +19,7 @@ export default function AboutPage({ locale }: { locale: Locale }) {
         ]}
       />
       <Navigation locale={locale} />
-      <main className="max-w-5xl mx-auto px-6 pt-16 pb-32">
+      <main>
         <AboutHeader locale={locale} />
         <ExperienceList locale={locale} />
         <TrainingList locale={locale} />

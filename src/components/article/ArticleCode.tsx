@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Icon from "@/components/Icon";
 
 interface ArticleCodeProps {
   language?: string;
@@ -23,15 +24,16 @@ export default function ArticleCode({ language, code }: ArticleCodeProps) {
 
   return (
     <figure className="article-code">
-      <figcaption className="flex items-center justify-between px-4 py-2 border-b border-outline-variant/30">
-        <span className="text-[10px] uppercase tracking-[0.2em] font-mono text-on-surface-variant/70">
+      <figcaption className="flex items-center justify-between px-4 py-2 border-b border-outline-variant/40">
+        <span className="label font-mono">
           {language ?? "code"}
         </span>
         <button
           type="button"
           onClick={copy}
-          className="text-[10px] uppercase tracking-[0.2em] font-mono text-on-surface-variant/70 hover:text-accent transition-colors"
+          className="label inline-flex items-center gap-1.5 h-8 hover:text-accent transition-colors duration-150"
         >
+          {copied && <Icon name="check" size={14} />}
           {copied ? "Copied" : "Copy"}
         </button>
       </figcaption>

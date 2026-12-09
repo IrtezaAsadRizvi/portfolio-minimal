@@ -1,28 +1,21 @@
 import { getContent, type Locale } from "@/lib/i18n";
-import Reveal from "./Reveal";
+import Panel from "./Panel";
+import Section from "./Section";
 
 export default function WebdevCodeBlock({ locale }: { locale: Locale }) {
   const { filename, lines } = getContent(locale).webdev.codeBlock;
   return (
-    <Reveal>
-      <section className="mb-12">
-        <div className="bg-surface-container-low p-6 border border-outline-variant/10">
-          <div className="flex items-center gap-2 mb-3">
-            <span className="w-2 h-2 bg-accent/40 status-dot" />
-            <span className="text-[10px] text-on-surface-variant/80 font-mono">
-              {filename}
-            </span>
-          </div>
-          <code className="text-sm font-mono text-on-surface-variant/70 block leading-relaxed">
-            {lines.map((line, i) => (
-              <span key={i}>
-                {line}
-                {i < lines.length - 1 && <br />}
-              </span>
-            ))}
-          </code>
-        </div>
-      </section>
-    </Reveal>
+    <Section className="pt-0!" aura>
+      <Panel>
+      <figure dir="ltr">
+        <figcaption className="label font-mono px-6 py-3 border-b border-outline-variant/40">
+          {filename}
+        </figcaption>
+        <pre className="overflow-x-auto px-6 py-5 text-sm leading-7 font-mono text-on-surface">
+          <code>{lines.join("\n")}</code>
+        </pre>
+      </figure>
+      </Panel>
+    </Section>
   );
 }

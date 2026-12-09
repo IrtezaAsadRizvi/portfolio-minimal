@@ -1,25 +1,17 @@
 import { getContent, type Locale } from "@/lib/i18n";
-import Reveal from "./Reveal";
+import Section from "./Section";
 
 export default function WebdevCurrentFocus({ locale }: { locale: Locale }) {
   const { sectionTitle, items } = getContent(locale).webdev.currentFocus;
   return (
-    <section className="mb-16">
-      <Reveal>
-        <h2 className="text-[11px] font-mono text-on-surface-variant/80 uppercase tracking-widest mb-4">
-          {sectionTitle}
-        </h2>
-      </Reveal>
-      <ul className="space-y-2">
-        {items.map((item, i) => (
-          <Reveal key={item} delay={i * 0.1}>
-            <li className="flex items-start">
-              <span className="mr-4 text-accent/70">-</span>
-              <span className="text-lg text-on-surface">{item}</span>
-            </li>
-          </Reveal>
+    <Section title={sectionTitle}>
+      <ul className="grid grid-cols-1 lg:grid-cols-2 gap-x-6 border-t border-outline-variant/60">
+        {items.map((item) => (
+          <li key={item} className="py-5 text-lead text-on-surface border-b border-outline-variant/60">
+            {item}
+          </li>
         ))}
       </ul>
-    </section>
+    </Section>
   );
 }

@@ -1,40 +1,49 @@
-import Link from "next/link";
 import { getContent, type Locale } from "@/lib/i18n";
 
+// The home page's head: the name, the story, then where to find me.
 export default function Hero({ locale }: { locale: Locale }) {
-  const { heading, description, socials } = getContent(locale).common.hero;
+  const { common } = getContent(locale);
+  const { heading, description, socials } = common.hero;
+  const paragraphs = Array.isArray(description) ? description : [description];
+  const [lead, ...rest] = paragraphs;
+
   return (
-    <header className="mb-24">
-      <div className="accent-rule mb-8 animate-in stagger-1" />
-      <h1 className="text-5xl lg:text-6xl tracking-tight text-primary mb-8 leading-[1.1] animate-in stagger-2">
-        {heading}
+    <header>
+      <p className="label flex items-center gap-2 mb-6 enter-item" style={{ animationDelay: "0ms" }}>
+        <span aria-hidden="true" className="w-1.5 h-1.5 rounded-full bg-accent" />
+        {common.navigation.availableForWork}
+      </p>
+      <h1 className="text-h1 text-primary">
+        <span className="enter-mask">
+          <span>{heading}</span>
+        </span>
       </h1>
-      <div className="max-w-2xl">
-        {(Array.isArray(description) ? description : [description]).map((paragraph, index) => (
-          <p
-            key={index}
-            className="text-lg text-on-surface-variant leading-relaxed mb-6 animate-in stagger-3"
-          >
-            {paragraph}
-          </p>
-        ))}
-        <div className="flex gap-5 items-center pt-2 animate-in stagger-4">
-          {socials.map((social) => (
-            <Link
-              key={social.label}
+
+      <p className="mt-8 text-lead text-on-surface max-w-[62ch] enter-item">{lead}</p>
+      {rest.length > 0 && (
+        <div className="mt-5 space-y-4 enter-item" style={{ ["--i" as string]: 1 }}>
+          {rest.map((paragraph, index) => (
+            <p key={index} className="text-on-surface-variant max-w-[62ch]">
+              {paragraph}
+            </p>
+          ))}
+        </div>
+      )}
+
+      <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 enter-item" style={{ ["--i" as string]: 2 }}>
+        {socials.map((social) => (
+          <li key={social.label}>
+            <a
               href={social.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-on-surface-variant/80 hover:text-accent transition-colors flex items-center gap-1.5 text-[10px] uppercase tracking-widest font-mono"
+              className="inline-flex items-center h-11 text-[15px] font-medium text-on-surface-variant hover:text-primary nav-link"
             >
-              <span className="material-symbols-outlined !text-sm">
-                {social.icon}
-              </span>
               {social.label}
-            </Link>
-          ))}
-        </div>
-      </div>
+            </a>
+          </li>
+        ))}
+      </ul>
     </header>
   );
 }

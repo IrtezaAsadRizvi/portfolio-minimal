@@ -1,37 +1,24 @@
-import Link from "next/link";
 import { getContent, type Locale } from "@/lib/i18n";
-import Reveal from "./Reveal";
+import Button from "./Button";
 
+// The about page's close: the stack and the availability, side by side.
 export default function TechnicalMeta({ locale }: { locale: Locale }) {
   const { coreStack, availability } = getContent(locale).about;
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-24">
-      <Reveal>
+    <div className="section pb-[var(--padt)]!">
+      <div className="wrap grid grid-cols-1 lg:grid-cols-2 gap-x-6 gap-y-16">
         <section>
-          <h2 className="text-[11px] uppercase tracking-widest text-on-surface-variant/80 font-mono mb-6">
-            {coreStack.sectionTitle}
-          </h2>
-          <p className="text-on-surface-variant text-sm leading-loose">
-            {coreStack.items}
-          </p>
+          <h2 className="text-h2 text-primary mb-8">{coreStack.sectionTitle}</h2>
+          <p className="text-lead text-on-surface max-w-[52ch]">{coreStack.items}</p>
         </section>
-      </Reveal>
-      <Reveal delay={0.15}>
         <section>
-          <h2 className="text-[11px] uppercase tracking-widest text-on-surface-variant/80 font-mono mb-6">
-            {availability.sectionTitle}
-          </h2>
-          <p className="text-primary text-sm">{availability.status}</p>
+          <h2 className="text-h2 text-primary mb-8">{availability.sectionTitle}</h2>
+          <p className="text-lead text-on-surface max-w-[52ch]">{availability.status}</p>
           <div className="mt-8">
-            <Link
-              href={availability.cta.href}
-              className="text-accent text-sm nav-link pb-0.5"
-            >
-              {availability.cta.label}
-            </Link>
+            <Button href={availability.cta.href}>{availability.cta.label}</Button>
           </div>
         </section>
-      </Reveal>
+      </div>
     </div>
   );
 }

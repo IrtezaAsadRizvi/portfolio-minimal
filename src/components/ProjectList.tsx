@@ -2,12 +2,12 @@
 
 import { useState } from "react";
 import { getContent, type Locale } from "@/lib/i18n";
-import ProjectFilters from "./ProjectFilters";
+import FilterTabs from "./FilterTabs";
 import ProjectItem from "./ProjectItem";
-import Reveal from "./Reveal";
+import Section from "./Section";
 
 export default function ProjectList({ locale }: { locale: Locale }) {
-  const { categories, projects } = getContent(locale).projects;
+  const { header, categories, projects } = getContent(locale).projects;
   const [active, setActive] = useState("All");
 
   const filtered =
@@ -16,15 +16,18 @@ export default function ProjectList({ locale }: { locale: Locale }) {
       : projects.filter((p) => p.category === active);
 
   return (
-    <>
-      <ProjectFilters categories={categories} active={active} onChange={setActive} />
-      <section className="space-y-16">
-        {filtered.map((project, i) => (
-          <Reveal key={project.title} delay={i * 0.07}>
-            <ProjectItem {...project} />
-          </Reveal>
+    <Section
+      aside={
+        <FilterTabs categories={categories} active={active} onChange={setActive} label={header.title} />
+      }
+    >
+      <ul className="rows">
+        {filtered.map((project) => (
+          <li key={project.title}>
+            <ProjectItem {...project} as="h2" />
+          </li>
         ))}
-      </section>
-    </>
+      </ul>
+    </Section>
   );
 }

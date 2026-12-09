@@ -19,7 +19,7 @@ export default function WritingPage({ locale }: { locale: Locale }) {
       />
       <BlogListingSchema locale={locale} />
       <Navigation locale={locale} />
-      <main className="max-w-5xl mx-auto px-6 pt-16 pb-32">
+      <main>
         <WritingHeader locale={locale} />
         <WritingList locale={locale} />
       </main>

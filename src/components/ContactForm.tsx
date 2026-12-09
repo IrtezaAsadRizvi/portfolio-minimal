@@ -2,11 +2,36 @@
 
 import { useState, type FormEvent } from "react";
 import { getContent, type Locale } from "@/lib/i18n";
-import Reveal from "./Reveal";
+import { GlassInput, GlassLayer, type GlassOptics } from "@/components/liquid-glass";
+import Button from "./Button";
+import Icon from "./Icon";
 
 type Errors = Record<string, string>;
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+// On the dark page the fields are a lighter pane with a faint white rim, so they stand off the ground.
+const FIELD_DARK: GlassOptics = {
+  dark: { tint: 0.6, tintColor: "#26262a", borderColor: "#ffffff", borderAlpha: 0.16 },
+};
+
+// The message box wears the same frosted glass as GlassInput (same optics values).
+const FIELD_GLASS: GlassOptics = {
+  outlineColor: "#000000",
+  outlineAlpha: 0.13,
+  outlineWidth: 0.85,
+  inner: 0.25,
+  reflection: 0.25,
+  caustic: 0.25,
+  rim: 0.75,
+  mirror: 0.25,
+  saturation: 2,
+  shadow: 1.74,
+  shadowSoftness: 4.17,
+  shadowOffset: 1.82,
+  shadowFlush: true,
+  ...FIELD_DARK,
+};
 
 type Validation = {
   nameRequired: string;
@@ -72,7 +97,7 @@ export default function ContactForm({ locale }: { locale: Locale }) {
 
   return (
     <form
-      className="space-y-12 max-w-2xl mb-24"
+      className="space-y-6 max-w-[640px]"
       action="https://api.web3forms.com/submit"
       method="POST"
       noValidate
@@ -93,82 +118,69 @@ export default function ContactForm({ locale }: { locale: Locale }) {
         name="redirect"
         value="https://web3forms.com/success"
       />
-      {fields.map((field, i) => {
+      {fields.map((field) => {
         const error = errors[field.id];
         const errorId = `${field.id}-error`;
+        const shared = {
+          id: field.id,
+          name: field.id,
+          placeholder: field.placeholder,
+          "aria-invalid": error ? (true as const) : undefined,
+          "aria-describedby": error ? errorId : undefined,
+        };
+        const prompt = (
+          <span aria-hidden="true" className={`font-mono ${error ? "text-(--error)" : "text-accent"}`}>
+            {field.prompt}
+          </span>
+        );
         return (
-          <Reveal key={field.id} delay={i * 0.1}>
-            <div className="flex flex-col">
-              <label
-                className="text-[0.75rem] uppercase tracking-widest text-on-surface-variant/80 font-mono mb-2"
-                htmlFor={field.id}
-              >
-                {field.label}
-              </label>
+          <div key={field.id} className="flex flex-col">
+            <label className="text-sm font-medium text-on-surface mb-2" htmlFor={field.id}>
+              {field.label}
+            </label>
+            {field.type === "textarea" ? (
+              // GlassInput is single-line, so the message box is built on the glass layer itself.
               <div
-                className={`flex items-start border-b transition-all duration-300 ${
-                  error
-                    ? "border-red-400/70 focus-within:border-red-400"
-                    : "border-outline-variant/30 focus-within:border-accent"
-                }`}
+                data-glass-host=""
+                className="relative flex items-start gap-2 rounded-3xl px-[18px] py-3 text-[16px] cursor-text border border-black/10 bg-white/70 text-neutral-900 backdrop-blur-md dark:border-white/15 dark:bg-neutral-900/70 dark:text-white data-[glass-tone=dark]:text-white data-[glass-tone=light]:text-neutral-900"
               >
-                <span
-                  className={`font-mono pr-3 pt-3 ${
-                    error ? "text-red-400" : "text-accent/80"
-                  }`}
-                >
-                  {field.prompt}
-                </span>
-                {field.type === "textarea" ? (
-                  <textarea
-                    id={field.id}
-                    name={field.id}
-                    placeholder={field.placeholder}
-                    rows={field.rows}
-                    aria-invalid={error ? true : undefined}
-                    aria-describedby={error ? errorId : undefined}
-                    onChange={() => clearError(field.id)}
-                    className="bg-transparent border-none py-3 text-on-surface placeholder:text-on-surface-variant/60 focus:ring-0 flex-1 resize-none focus:outline-none"
-                  />
-                ) : (
-                  <input
-                    id={field.id}
-                    name={field.id}
-                    type={field.type}
-                    placeholder={field.placeholder}
-                    aria-invalid={error ? true : undefined}
-                    aria-describedby={error ? errorId : undefined}
-                    onChange={() => clearError(field.id)}
-                    className="bg-transparent border-none py-3 text-on-surface placeholder:text-on-surface-variant/60 focus:ring-0 flex-1 focus:outline-none"
-                  />
-                )}
+                <GlassLayer material="clear" tint={0.74} blur={3.5} swell={false} optics={FIELD_GLASS} />
+                <span className="opacity-60 select-none">{prompt}</span>
+                <textarea
+                  {...shared}
+                  rows={field.rows}
+                  onChange={() => clearError(field.id)}
+                  className="flex-1 min-w-0 resize-none bg-transparent font-medium focus-visible:outline-none! placeholder:font-normal placeholder:text-current/50"
+                />
               </div>
-              {error && (
-                <p
-                  id={errorId}
-                  role="alert"
-                  className="mt-2 text-[0.7rem] font-mono uppercase tracking-widest text-red-400"
-                >
-                  {error}
-                </p>
-              )}
-            </div>
-          </Reveal>
+            ) : (
+              <GlassInput
+                {...shared}
+                size="lg"
+                optics={FIELD_DARK}
+                className="w-full"
+                inputClassName="focus-visible:outline-none!"
+                type={field.type}
+                start={prompt}
+                clearLabel={`Clear ${field.label}`}
+                autoComplete={field.id === "email" ? "email" : field.id === "name" ? "name" : undefined}
+                onValueChange={() => clearError(field.id)}
+              />
+            )}
+            {error && (
+              <p id={errorId} role="alert" className="mt-2 text-sm text-(--error)">
+                {error}
+              </p>
+            )}
+          </div>
         );
       })}
-      <Reveal delay={0.35}>
-        <div className="pt-4">
-          <button
-            type="submit"
-            className="group flex items-center gap-4 text-accent text-base font-medium tracking-tight hover-lift"
-          >
-            <span className="nav-link pb-0.5">{submitLabel}</span>
-            <span className="material-symbols-outlined text-sm opacity-60 group-hover:opacity-100 group-hover:translate-x-1 transition-all duration-300">
-              arrow_forward
-            </span>
-          </button>
-        </div>
-      </Reveal>
+      <div className="pt-2">
+        <Button type="submit">
+          {submitLabel}
+          <Icon name="arrowRight" className="rtl:-scale-x-100" />
+        </Button>
+      </div>
     </form>
   );
 }

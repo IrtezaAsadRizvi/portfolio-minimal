@@ -6,7 +6,6 @@ import CodeBlock from "@/components/CodeBlock";
 import AIWritings from "@/components/AIWritings";
 import AiMegalistBanner from "@/components/AiMegalistBanner";
 import TrainingList from "@/components/TrainingList";
-import Reveal from "@/components/Reveal";
 import Footer from "@/components/Footer";
 import Breadcrumb from "@/components/Breadcrumb";
 import { getContent, localePath, type Locale } from "@/lib/i18n";
@@ -24,18 +23,12 @@ export default function AIPage({ locale }: { locale: Locale }) {
         ]}
       />
       <Navigation locale={locale} />
-      <main className="max-w-5xl mx-auto px-6 pt-16 pb-32">
+      <main>
         <AIHero locale={locale} />
         <CurrentFocus locale={locale} />
-        <AiMegalistBanner locale={locale} className="mb-16" />
-        <Reveal>
-          <div className="w-full h-px bg-outline-variant/20 mb-16 line-draw" />
-        </Reveal>
+        <AiMegalistBanner locale={locale} />
         <ToolsAndExperiments locale={locale} />
         <CodeBlock locale={locale} />
-        <Reveal>
-          <div className="w-full h-px bg-outline-variant/20 mb-16 line-draw" />
-        </Reveal>
         <TrainingList
           locale={locale}
           includeOnly={["AI"]}

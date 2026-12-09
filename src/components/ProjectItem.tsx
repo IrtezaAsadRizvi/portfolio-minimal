@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Icon from "./Icon";
 
 interface ProjectItemProps {
   title: string;
@@ -9,48 +10,44 @@ interface ProjectItemProps {
     label: string;
     href: string;
   };
+  /** Heading level: h2 when the list sits right under the page's h1. */
+  as?: "h2" | "h3";
 }
 
+// One row of a project list: the whole row is the link.
 export default function ProjectItem({
   title,
   tag,
   description,
   stack,
   link,
+  as: Heading = "h3",
 }: ProjectItemProps) {
   return (
     <Link
       href={link.href}
       target="_blank"
       rel="noopener noreferrer"
-      className="group item-reveal relative flex flex-col md:flex-row md:items-baseline md:justify-between gap-2"
+      className="row-link block"
     >
-      <div className="flex-1">
-        <div className="flex items-center gap-3 mb-1">
-          <h2 className="text-lg font-medium text-primary group-hover:text-accent transition-colors duration-300">
-            {title}
-          </h2>
-          <span className="text-[10px] text-on-surface-variant/80 font-mono tracking-tighter uppercase">
-            [{tag}]
-          </span>
-        </div>
-        <p className="text-on-surface-variant text-sm mb-3 max-w-2xl leading-relaxed">
-          {description}
-        </p>
-        <div className="flex gap-4 text-[11px] font-mono text-accent/80">
-          {stack.map((tech) => (
-            <span key={tech}>[{tech}]</span>
-          ))}
-        </div>
+      <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+        <Heading className="row-title font-sans text-h3 font-medium text-primary">{title}</Heading>
+        <p className="label">{tag}</p>
       </div>
-      <div className="mt-4 md:mt-0">
-        <span className="project-link flex items-center gap-1 text-sm text-on-surface-variant/80 group-hover:text-accent transition-colors duration-300">
-          {link.label}
-          <span className="material-symbols-outlined arrow text-sm">
-            north_east
-          </span>
-        </span>
+      <div className="mt-2">
+        <p className="text-on-surface-variant max-w-[62ch]">{description}</p>
+        {stack.length > 0 && (
+          <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1 label">
+            {stack.map((tech) => (
+              <li key={tech}>{tech}</li>
+            ))}
+          </ul>
+        )}
       </div>
+      <span className="label flex items-center gap-1.5 mt-4">
+        {link.label}
+        <Icon name="arrowUpRight" size={16} className="arrow" />
+      </span>
     </Link>
   );
 }

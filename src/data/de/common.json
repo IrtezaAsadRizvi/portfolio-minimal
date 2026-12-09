@@ -8,13 +8,13 @@
     "menuLabel": "Menü",
     "availableForWork": "Verfügbar für Aufträge",
     "links": [
-      { "label": "STARTSEITE", "href": "/" },
-      { "label": "PROJEKTE", "href": "/projects" },
+      { "label": "Startseite", "href": "/" },
+      { "label": "Projekte", "href": "/projects" },
       { "label": "KI", "href": "/ai" },
-      { "label": "WEBDEV", "href": "/webdev" },
-      { "label": "ÜBER MICH", "href": "/about" },
-      { "label": "BLOG", "href": "/writing" },
-      { "label": "KONTAKT", "href": "/contact" }
+      { "label": "WebDev", "href": "/webdev" },
+      { "label": "Über mich", "href": "/about" },
+      { "label": "Blog", "href": "/writing" },
+      { "label": "Kontakt", "href": "/contact" }
     ]
   },
   "hero": {
@@ -112,7 +112,7 @@
     ]
   },
   "footer": {
-    "copyright": "© 2024 IRTEZA - ALLE RECHTE VORBEHALTEN",
-    "tagline": "MIT PRÄZISION GEBAUT"
+    "copyright": "© 2024 Irteza - Alle Rechte vorbehalten",
+    "tagline": "Mit Präzision gebaut"
   }
 }

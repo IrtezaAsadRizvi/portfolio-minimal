@@ -8,13 +8,13 @@
     "menuLabel": "Menu",
     "availableForWork": "Ledig for opgaver",
     "links": [
-      { "label": "FORSIDE", "href": "/" },
-      { "label": "PROJEKTER", "href": "/projects" },
+      { "label": "Forside", "href": "/" },
+      { "label": "Projekter", "href": "/projects" },
       { "label": "AI", "href": "/ai" },
-      { "label": "WEBDEV", "href": "/webdev" },
-      { "label": "OM MIG", "href": "/about" },
-      { "label": "BLOG", "href": "/writing" },
-      { "label": "KONTAKT", "href": "/contact" }
+      { "label": "WebDev", "href": "/webdev" },
+      { "label": "Om mig", "href": "/about" },
+      { "label": "Blog", "href": "/writing" },
+      { "label": "Kontakt", "href": "/contact" }
     ]
   },
   "hero": {
@@ -112,7 +112,7 @@
     ]
   },
   "footer": {
-    "copyright": "© 2024 IRTEZA - ALLE RETTIGHEDER FORBEHOLDES",
-    "tagline": "BYGGET MED PRÆCISION"
+    "copyright": "© 2024 Irteza - Alle rettigheder forbeholdes",
+    "tagline": "Bygget med præcision"
   }
 }

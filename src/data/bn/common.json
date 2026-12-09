@@ -11,7 +11,7 @@
       { "label": "হোম", "href": "/" },
       { "label": "প্রজেক্ট", "href": "/projects" },
       { "label": "AI", "href": "/ai" },
-      { "label": "WEBDEV", "href": "/webdev" },
+      { "label": "WebDev", "href": "/webdev" },
       { "label": "পরিচিতি", "href": "/about" },
       { "label": "ব্লগ", "href": "/writing" },
       { "label": "যোগাযোগ", "href": "/contact" }

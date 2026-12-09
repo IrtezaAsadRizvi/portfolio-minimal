@@ -17,7 +17,7 @@ export default function ProjectsPage({ locale }: { locale: Locale }) {
         ]}
       />
       <Navigation locale={locale} />
-      <main className="max-w-5xl mx-auto px-6 pt-16 pb-32">
+      <main>
         <ProjectHeader locale={locale} />
         <ProjectList locale={locale} />
       </main>

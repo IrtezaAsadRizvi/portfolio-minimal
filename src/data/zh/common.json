@@ -11,7 +11,7 @@
       { "label": "首页", "href": "/" },
       { "label": "项目", "href": "/projects" },
       { "label": "AI", "href": "/ai" },
-      { "label": "WEBDEV", "href": "/webdev" },
+      { "label": "WebDev", "href": "/webdev" },
       { "label": "关于", "href": "/about" },
       { "label": "博客", "href": "/writing" },
       { "label": "联系", "href": "/contact" }
@@ -112,7 +112,7 @@
     ]
   },
   "footer": {
-    "copyright": "© 2024 IRTEZA - 保留所有权利",
+    "copyright": "© 2024 Irteza - 保留所有权利",
     "tagline": "精雕细琢"
   }
 }

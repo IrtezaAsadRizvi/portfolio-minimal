@@ -2,8 +2,8 @@
 
 import { useMemo, useState } from "react";
 import { getContent, type Locale } from "@/lib/i18n";
-import Reveal from "./Reveal";
-import TrainingFilters from "./TrainingFilters";
+import FilterTabs from "./FilterTabs";
+import Section from "./Section";
 import TrainingItem from "./TrainingItem";
 import TrainingModal, { type TrainingItemData } from "./TrainingModal";
 
@@ -64,32 +64,28 @@ export default function TrainingList({
   const title = sectionTitle ?? training.sectionTitle;
 
   return (
-    <section className="mb-24">
-      <Reveal>
-        <h2 className="text-[11px] uppercase tracking-widest text-on-surface-variant/80 font-mono mb-10">
-          {title}
-        </h2>
-      </Reveal>
-
-      {showFilterRow && (
-        <Reveal delay={0.05}>
-          <TrainingFilters
+    <Section
+      title={title}
+      aside={
+        showFilterRow && (
+          <FilterTabs
             categories={visibleCategories}
             active={activeCategory}
             onChange={setActiveCategory}
+            label={title}
           />
-        </Reveal>
-      )}
-
-      <div className="space-y-12">
-        {filteredItems.map((item, i) => (
-          <Reveal key={item.slug} delay={i * 0.08}>
+        )
+      }
+    >
+      <ul className="rows">
+        {filteredItems.map((item) => (
+          <li key={item.slug}>
             <TrainingItem item={item} onSelect={setSelected} />
-          </Reveal>
+          </li>
         ))}
-      </div>
+      </ul>
 
       <TrainingModal item={selected} onClose={() => setSelected(null)} />
-    </section>
+    </Section>
   );
 }

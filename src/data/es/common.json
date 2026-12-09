@@ -8,13 +8,13 @@
     "menuLabel": "Menú",
     "availableForWork": "Disponible para trabajos",
     "links": [
-      { "label": "INICIO", "href": "/" },
-      { "label": "PROYECTOS", "href": "/projects" },
+      { "label": "Inicio", "href": "/" },
+      { "label": "Proyectos", "href": "/projects" },
       { "label": "IA", "href": "/ai" },
-      { "label": "WEBDEV", "href": "/webdev" },
-      { "label": "SOBRE MÍ", "href": "/about" },
-      { "label": "BLOG", "href": "/writing" },
-      { "label": "CONTACTO", "href": "/contact" }
+      { "label": "WebDev", "href": "/webdev" },
+      { "label": "Sobre mí", "href": "/about" },
+      { "label": "Blog", "href": "/writing" },
+      { "label": "Contacto", "href": "/contact" }
     ]
   },
   "hero": {
@@ -112,7 +112,7 @@
     ]
   },
   "footer": {
-    "copyright": "© 2024 IRTEZA - TODOS LOS DERECHOS RESERVADOS",
-    "tagline": "CONSTRUIDO CON PRECISIÓN"
+    "copyright": "© 2024 Irteza - Todos los derechos reservados",
+    "tagline": "Construido con precisión"
   }
 }

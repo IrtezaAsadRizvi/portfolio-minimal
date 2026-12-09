@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Instrument_Serif, Sora, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { OG_IMAGE } from "@/lib/metadata";
+import ThemePreview from "@/components/ThemePreview";
 
 const instrumentSerif = Instrument_Serif({
   weight: "400",
@@ -264,10 +265,6 @@ export default function RootLayout({
     >
       <head>
         <link
-          href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
-          rel="stylesheet"
-        />
-        <link
           rel="alternate"
           type="application/rss+xml"
           title="Irteza Asad Rizvi - Writing"
@@ -297,7 +294,11 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
         />
       </head>
-      <body className="font-sans">{children}</body>
+      <body className="font-sans">
+        {children}
+        {/* Theme comparison tool for the try-unslop branch; dev server only. */}
+        {process.env.NODE_ENV === "development" && <ThemePreview />}
+      </body>
     </html>
   );
 }

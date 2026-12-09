@@ -2,12 +2,12 @@
 
 import { useState } from "react";
 import { getContent, type Locale } from "@/lib/i18n";
-import WritingFilters from "./WritingFilters";
-import WritingItem from "./WritingItem";
-import Reveal from "./Reveal";
+import FilterTabs from "./FilterTabs";
+import PostRow from "./PostRow";
+import Section from "./Section";
 
 export default function WritingList({ locale }: { locale: Locale }) {
-  const { categories, posts } = getContent(locale).writing;
+  const { header, categories, posts } = getContent(locale).writing;
   const [active, setActive] = useState("All");
 
   const filtered =
@@ -16,15 +16,18 @@ export default function WritingList({ locale }: { locale: Locale }) {
       : posts.filter((p) => p.category === active);
 
   return (
-    <>
-      <WritingFilters categories={categories} active={active} onChange={setActive} />
-      <section className="space-y-12">
-        {filtered.map((post, i) => (
-          <Reveal key={post.title} delay={i * 0.06}>
-            <WritingItem {...post} />
-          </Reveal>
+    <Section
+      aside={
+        <FilterTabs categories={categories} active={active} onChange={setActive} label={header.title} />
+      }
+    >
+      <ul className="rows">
+        {filtered.map((post) => (
+          <li key={post.title}>
+            <PostRow {...post} as="h2" />
+          </li>
         ))}
-      </section>
-    </>
+      </ul>
+    </Section>
   );
 }

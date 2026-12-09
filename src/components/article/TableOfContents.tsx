@@ -31,20 +31,20 @@ export default function TableOfContents({ headings }: { headings: Heading[] }) {
 
   return (
     <nav aria-label="On this page">
-      <p className="text-[10px] uppercase tracking-[0.3em] font-mono text-on-surface-variant/70 mb-4">
+      <p className="label mb-4">
         On this page
       </p>
-      <ol className="space-y-1 border-l border-outline-variant/40">
+      <ol className="space-y-1 border-s border-outline-variant/60">
         {headings.map((h) => {
           const isActive = h.id === active;
           return (
             <li key={h.id}>
               <a
                 href={`#${h.id}`}
-                className={`block -ml-px border-l pl-4 py-1.5 text-[13px] leading-snug transition-colors ${
+                className={`block -ms-px border-s ps-4 py-1.5 text-sm leading-snug transition-colors duration-150 ${
                   isActive
                     ? "border-accent text-primary"
-                    : "border-transparent text-on-surface-variant/70 hover:text-on-surface"
+                    : "border-transparent text-on-surface-variant hover:text-primary"
                 }`}
               >
                 {h.text}

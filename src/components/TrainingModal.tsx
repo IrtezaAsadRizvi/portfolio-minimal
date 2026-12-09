@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import Tilt from "./Tilt";
+import Icon from "./Icon";
 
 export interface TrainingItemData {
   slug: string;
@@ -126,42 +126,28 @@ export default function TrainingModal({ item, onClose }: TrainingModalProps) {
       onMouseDown={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
-      className="fixed inset-0 z-[100] flex flex-col items-center justify-center gap-6 bg-surface/85 backdrop-blur-sm p-4 md:p-12 outline-none"
+      className="fixed inset-0 z-[100] flex flex-col items-center justify-center gap-6 bg-background/80 backdrop-blur-xl p-4 md:p-12 outline-none"
       style={{ animation: "fadeIn 200ms ease-out forwards" }}
     >
-      <Tilt
-        className="relative overflow-hidden rounded-sm shadow-2xl"
+      <div
+        className="relative overflow-hidden rounded-(--r-md) shadow-2xl"
         style={{
           aspectRatio: `${item.width} / ${item.height}`,
           width: `min(56rem, calc(100svw - 2rem), calc((100svh - 11rem) * ${item.width} / ${item.height}))`,
         }}
       >
         <CertificatePreview key={item.slug} item={item} />
-      </Tilt>
+      </div>
 
-      <div className="flex items-center gap-2">
+      <div className="flex items-center gap-3">
         <a
           href={item.certificate}
           download
           aria-label={item.downloadLabel}
           title={item.downloadLabel}
-          className="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-accent transition-colors"
+          className="w-11 h-11 flex items-center justify-center rounded-full border border-outline-variant/60 bg-surface-container/70 text-primary hover:text-accent transition-colors duration-150"
         >
-          <svg
-            width="22"
-            height="22"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.25"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            aria-hidden="true"
-          >
-            <path d="M12 3v13" />
-            <path d="M6 11l6 6 6-6" />
-            <path d="M4 21h16" />
-          </svg>
+          <Icon name="download" size={20} />
         </a>
 
         {item.link && item.linkLabel && (
@@ -171,23 +157,9 @@ export default function TrainingModal({ item, onClose }: TrainingModalProps) {
             rel="noopener noreferrer"
             aria-label={item.linkLabel}
             title={item.linkLabel}
-            className="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-accent transition-colors"
+            className="w-11 h-11 flex items-center justify-center rounded-full border border-outline-variant/60 bg-surface-container/70 text-primary hover:text-accent transition-colors duration-150"
           >
-            <svg
-              width="22"
-              height="22"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.25"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M14 4h6v6" />
-              <path d="M20 4l-9 9" />
-              <path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" />
-            </svg>
+            <Icon name="arrowUpRight" size={20} />
           </a>
         )}
       </div>

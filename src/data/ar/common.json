@@ -11,7 +11,7 @@
       { "label": "الرئيسية", "href": "/" },
       { "label": "المشاريع", "href": "/projects" },
       { "label": "الذكاء الاصطناعي", "href": "/ai" },
-      { "label": "WEBDEV", "href": "/webdev" },
+      { "label": "WebDev", "href": "/webdev" },
       { "label": "نبذة", "href": "/about" },
       { "label": "المدوّنة", "href": "/writing" },
       { "label": "تواصل", "href": "/contact" }

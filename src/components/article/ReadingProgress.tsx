@@ -27,7 +27,7 @@ export default function ReadingProgress() {
       className="fixed top-0 left-0 right-0 h-[2px] z-[60] pointer-events-none"
     >
       <div
-        className="h-full bg-accent/80 origin-left"
+        className="h-full bg-accent/80 origin-left rtl:origin-right"
         style={{ transform: `scaleX(${progress})` }}
       />
     </div>

@@ -1,4 +1,6 @@
+import Aura from "@/components/Aura";
 import Navigation from "@/components/Navigation";
+import PageHeader from "@/components/PageHeader";
 import ContactForm from "@/components/ContactForm";
 import SystemMeta from "@/components/SystemMeta";
 import ContactSidebar from "@/components/ContactSidebar";
@@ -19,23 +21,19 @@ export default function ContactPage({ locale }: { locale: Locale }) {
         ]}
       />
       <Navigation locale={locale} />
-      <main className="max-w-5xl mx-auto px-6 pt-16 pb-32">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-12">
-          <div className="md:col-span-8 animate-in">
-            <div className="accent-rule mb-6" />
-            <h1 className="text-4xl tracking-tight text-primary mb-8 leading-tight">
-              {header.title}
-            </h1>
-            <div className="mb-12 max-w-xl">
-              <p className="text-on-surface-variant text-lg leading-relaxed">
-                {header.description}
-              </p>
+      <main>
+        <PageHeader title={header.title} description={header.description} />
+        {/* The form on the left, the links and status on the right; one column on a phone. */}
+        <div className="section relative isolate pb-[var(--padt)]!">
+          <Aura />
+          <div className="wrap grid grid-cols-1 lg:grid-cols-12 gap-x-12 gap-y-16">
+            <div className="lg:col-span-8 min-w-0">
+              <ContactForm locale={locale} />
+              <SystemMeta locale={locale} />
             </div>
-            <ContactForm locale={locale} />
-            <SystemMeta locale={locale} />
-          </div>
-          <div className="md:col-span-4">
-            <ContactSidebar locale={locale} />
+            <div className="lg:col-span-4">
+              <ContactSidebar locale={locale} />
+            </div>
           </div>
         </div>
       </main>

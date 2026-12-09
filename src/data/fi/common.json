@@ -8,13 +8,13 @@
     "menuLabel": "Valikko",
     "availableForWork": "Vapaana töihin",
     "links": [
-      { "label": "ETUSIVU", "href": "/" },
-      { "label": "PROJEKTIT", "href": "/projects" },
+      { "label": "Etusivu", "href": "/" },
+      { "label": "Projektit", "href": "/projects" },
       { "label": "AI", "href": "/ai" },
-      { "label": "WEBDEV", "href": "/webdev" },
-      { "label": "TIETOA", "href": "/about" },
-      { "label": "BLOGI", "href": "/writing" },
-      { "label": "YHTEYSTIEDOT", "href": "/contact" }
+      { "label": "WebDev", "href": "/webdev" },
+      { "label": "Tietoa", "href": "/about" },
+      { "label": "Blogi", "href": "/writing" },
+      { "label": "Yhteystiedot", "href": "/contact" }
     ]
   },
   "hero": {
@@ -112,7 +112,7 @@
     ]
   },
   "footer": {
-    "copyright": "© 2024 IRTEZA - KAIKKI OIKEUDET PIDÄTETÄÄN",
-    "tagline": "RAKENNETTU TÄSMÄLLISESTI"
+    "copyright": "© 2024 Irteza - Kaikki oikeudet pidätetään",
+    "tagline": "Rakennettu täsmällisesti"
   }
 }

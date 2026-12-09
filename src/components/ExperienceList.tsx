@@ -1,59 +1,47 @@
 import { getContent, type Locale } from "@/lib/i18n";
-import Reveal from "./Reveal";
+import Section from "./Section";
 
 export default function ExperienceList({ locale }: { locale: Locale }) {
   const { sectionTitle, positions } = getContent(locale).about.experience;
   return (
-    <section className="mb-24">
-      <Reveal>
-        <h2 className="text-[11px] uppercase tracking-widest text-on-surface-variant/80 font-mono mb-10">
-          {sectionTitle}
-        </h2>
-      </Reveal>
-      <div className="space-y-14">
-        {positions.map((pos, i) => (
-          <Reveal key={pos.role} delay={i * 0.12}>
-            <article className="grid grid-cols-1 md:grid-cols-[1fr_auto] gap-2">
+    <Section title={sectionTitle}>
+      <ul className="rows">
+        {positions.map((pos) => (
+          <li key={pos.role} className="py-8">
+            <article>
               <div>
-                <h3 className="text-primary font-medium">{pos.role}</h3>
-                <p className="text-on-surface-variant/80 text-sm mb-4">
+                <h3 className="text-h3 font-medium text-primary">{pos.role}</h3>
+                <p className="mt-1 text-on-surface-variant">
                   {pos.website ? (
-                    <a
-                      href={pos.website}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="hover:text-accent transition-colors"
-                    >
+                    <a href={pos.website} target="_blank" rel="noreferrer" className="link">
                       {pos.company}
                     </a>
                   ) : (
                     pos.company
                   )}
                   {pos.location && (
-                    <span className="text-on-surface-variant/70">
+                    <span>
                       {" · "}
                       {pos.location}
                     </span>
                   )}
                 </p>
-                {pos.bullets && pos.bullets.length > 0 && (
-                  <ul className="text-on-surface-variant text-sm space-y-2 max-w-xl">
-                    {pos.bullets.map((bullet) => (
-                      <li key={bullet} className="flex gap-3">
-                        <span className="text-accent/70">-</span>
-                        {bullet}
-                      </li>
-                    ))}
-                  </ul>
-                )}
+                <p className="label mt-2 tabular-nums">{pos.period}</p>
               </div>
-              <div className="text-accent/80 text-sm font-mono tabular-nums md:text-right">
-                {pos.period}
-              </div>
+              {pos.bullets && pos.bullets.length > 0 && (
+                <ul className="mt-5 space-y-2 text-on-surface">
+                  {pos.bullets.map((bullet) => (
+                    <li key={bullet} className="flex gap-3">
+                      <span aria-hidden="true" className="mt-[0.7em] h-1 w-1 shrink-0 rounded-full bg-accent" />
+                      {bullet}
+                    </li>
+                  ))}
+                </ul>
+              )}
             </article>
-          </Reveal>
+          </li>
         ))}
-      </div>
-    </section>
+      </ul>
+    </Section>
   );
 }

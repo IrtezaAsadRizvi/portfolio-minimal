@@ -5,6 +5,25 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { getContent, localePath, type Locale } from "@/lib/i18n";
+import { GlassBadge, GlassLayer, type GlassOptics } from "@/components/liquid-glass";
+import Icon from "./Icon";
+
+// The bar is a still pane of frosted glass: no swell, no drop shadow, a faint line on its rim.
+const BAR_GLASS: GlassOptics = {
+  shadow: 0,
+  cursorLight: false,
+  dispersion: 0,
+  light: 0.5,
+  borderColor: "#ffffff",
+  borderAlpha: 0.1,
+};
+
+// The link that carries the moving "Now" badge (the current focus).
+const BADGE_HREF = "/ai";
+
+function NowBadge() {
+  return <GlassBadge className="w-12! bg-accent! text-background! font-sans">Now</GlassBadge>;
+}
 
 export default function Navigation({ locale }: { locale: Locale }) {
   const { logo, menuLabel, availableForWork, links } = getContent(locale).common.navigation;
@@ -36,165 +55,112 @@ export default function Navigation({ locale }: { locale: Locale }) {
 
   return (
     <>
-      <nav className="flex justify-between items-center w-full px-6 py-8 max-w-5xl mx-auto animate-in">
-        <Link
-          href={localePath(locale, "/")}
-          aria-label={logo}
-          className="flex items-center hover:opacity-80 transition-opacity"
-        >
-          <Image
-            src="/logo.png"
-            alt={logo}
-            width={32}
-            height={32}
-            priority
-            className="rounded-sm"
-          />
-        </Link>
+      <header
+        data-glass-host=""
+        className="fixed top-0 -inset-x-3 px-3 z-30 h-[var(--nav)] border-b border-outline-variant/40 bg-background/75 backdrop-blur-xl"
+      >
+        <GlassLayer material="clear" blur={12} tint={0.7} swell={false} optics={BAR_GLASS} />
+        <nav className="wrap h-full flex items-center justify-between">
+          <Link
+            href={localePath(locale, "/")}
+            className="flex items-center gap-3 h-11 text-primary"
+          >
+            <Image
+              src="/logo.png"
+              alt=""
+              width={28}
+              height={28}
+              priority
+              className="rounded-[6px]"
+            />
+            <span className="font-display text-xl leading-none">{logo}</span>
+          </Link>
 
-        <div className="hidden md:flex gap-6 items-center">
-          {links.map((link) => {
-            const localizedHref = localePath(locale, link.href);
-            const isActive = normalized === localizedHref;
-            const isFeatured = link.href === "/ai";
-            return (
-              <Link
-                key={link.href}
-                href={localizedHref}
-                className={`text-[11px] font-mono tracking-widest transition-colors nav-link ${
-                  isActive
-                    ? "text-accent nav-link-active"
-                    : isFeatured
-                      ? "text-accent hover:text-primary inline-flex items-center gap-1.5"
-                      : "text-on-surface-variant/80 hover:text-primary"
-                }`}
-              >
-                {isFeatured && !isActive && (
-                  <span
-                    aria-hidden="true"
-                    className="material-symbols-outlined !text-[14px] text-accent star-pop"
-                    style={{ fontVariationSettings: '"FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24' }}
-                  >
-                    star
-                  </span>
-                )}
-                {link.label}
-              </Link>
-            );
-          })}
-        </div>
+          <div className="hidden lg:flex gap-8 items-center">
+            {links.map((link) => {
+              const localizedHref = localePath(locale, link.href);
+              const isActive = normalized === localizedHref;
+              return (
+                <Link
+                  key={link.href}
+                  href={localizedHref}
+                  aria-current={isActive ? "page" : undefined}
+                  className={`relative inline-flex items-center gap-2 text-[15px] font-medium nav-link ${
+                    isActive ? "text-primary" : "text-on-surface-variant hover:text-primary"
+                  }`}
+                >
+                  {link.label}
+                  {link.href === BADGE_HREF && <NowBadge />}
+                </Link>
+              );
+            })}
+          </div>
 
-        <button
-          type="button"
-          onClick={() => setOpen(true)}
-          aria-label={menuLabel}
-          aria-expanded={open}
-          aria-controls="mobile-menu"
-          className="md:hidden relative z-50 flex items-center justify-center w-10 h-10 text-on-surface-variant hover:text-accent transition-colors"
-        >
-          <span className="material-symbols-outlined">menu</span>
-        </button>
-      </nav>
+          <button
+            type="button"
+            onClick={() => setOpen(true)}
+            aria-label={menuLabel}
+            aria-expanded={open}
+            aria-controls="mobile-menu"
+            className="lg:hidden -me-2.5 flex items-center justify-center w-11 h-11 text-primary"
+          >
+            <Icon name="menu" size={22} />
+          </button>
+        </nav>
+      </header>
 
+      {/* Under 1024px the menu is a full-screen sheet. */}
       <div
-        onClick={close}
-        aria-hidden="true"
-        className={`md:hidden fixed inset-0 z-40 bg-background/70 backdrop-blur-sm transition-opacity duration-300 ${
-          open ? "opacity-100" : "opacity-0 pointer-events-none"
-        }`}
-      />
-
-      <aside
         id="mobile-menu"
         role="dialog"
         aria-modal="true"
-        aria-label="Site navigation"
-        style={{
-          transform: open ? "translateX(0)" : "translateX(100%)",
-          transition: "transform 0.5s cubic-bezier(0.16, 1, 0.3, 1)",
-          willChange: "transform",
-        }}
-        className="md:hidden fixed top-0 right-0 z-50 h-full w-[78%] max-w-xs bg-surface border-l border-outline-variant/20 shadow-2xl"
+        aria-label={menuLabel}
+        inert={!open}
+        className={`lg:hidden fixed inset-0 z-40 flex flex-col bg-background transition-[opacity,transform] ease-(--ease) ${
+          open
+            ? "opacity-100 translate-y-0 duration-200"
+            : "opacity-0 -translate-y-1.5 pointer-events-none duration-[120ms]"
+        }`}
       >
-        <div className="flex items-center justify-between px-6 py-8">
-          <span className="text-[0.75rem] uppercase tracking-widest text-on-surface-variant/80 font-mono">
-            {menuLabel}
-          </span>
+        <div className="wrap h-[var(--nav)] shrink-0 flex items-center justify-between">
+          <span className="label">{menuLabel}</span>
           <button
             type="button"
             onClick={close}
             aria-label="Close menu"
-            className="flex items-center justify-center w-10 h-10 text-on-surface-variant hover:text-accent transition-colors"
+            className="-me-2.5 flex items-center justify-center w-11 h-11 text-primary"
           >
-            <span className="material-symbols-outlined">close</span>
+            <Icon name="close" size={22} />
           </button>
         </div>
 
-        <div className="accent-rule mx-6 mb-8" />
-
-        <ul className="px-6 font-mono text-[0.7rem] space-y-5 text-on-surface-variant">
-          {links.map((link, i) => {
+        <ul className="wrap rows flex-1 overflow-y-auto pt-4">
+          {links.map((link) => {
             const localizedHref = localePath(locale, link.href);
             const isActive = normalized === localizedHref;
-            const isFeatured = link.href === "/ai";
             return (
-              <li
-                key={link.href}
-                style={{
-                  opacity: open ? 1 : 0,
-                  transform: open ? "translateX(0)" : "translateX(16px)",
-                  transition:
-                    "opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s cubic-bezier(0.16, 1, 0.3, 1)",
-                  transitionDelay: open ? `${120 + i * 60}ms` : "0ms",
-                }}
-              >
+              <li key={link.href}>
                 <Link
                   href={localizedHref}
                   onClick={close}
-                  className="flex items-center gap-4 group"
+                  aria-current={isActive ? "page" : undefined}
+                  className={`relative flex items-center gap-3 h-14 font-display text-2xl ${
+                    isActive ? "text-accent" : "text-primary"
+                  }`}
                 >
-                  <span className="text-accent/80">
-                    {String(i + 1).padStart(2, "0")}
-                  </span>
-                  <span
-                    className={`tracking-widest flex-1 transition-colors flex items-center gap-2 ${
-                      isActive || isFeatured
-                        ? "text-accent"
-                        : "text-on-surface group-hover:text-accent"
-                    }`}
-                  >
-                    {link.label}
-                    {isFeatured && !isActive && (
-                      <span
-                        aria-hidden="true"
-                        className="material-symbols-outlined !text-[14px] text-accent star-pop"
-                        style={{ fontVariationSettings: '"FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24' }}
-                      >
-                        star
-                      </span>
-                    )}
-                  </span>
-                  <span className="material-symbols-outlined text-xs opacity-0 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all duration-300">
-                    north_east
-                  </span>
+                  {link.label}
+                  {link.href === BADGE_HREF && <NowBadge />}
                 </Link>
               </li>
             );
           })}
         </ul>
 
-        <div
-          className={`absolute bottom-8 left-6 right-6 font-mono text-[0.65rem] text-on-surface-variant/80 transition-opacity duration-500 ${
-            open ? "opacity-100" : "opacity-0"
-          }`}
-          style={{ transitionDelay: open ? `${120 + links.length * 60}ms` : "0ms" }}
-        >
-          <div className="flex items-center gap-2">
-            <span className="w-1.5 h-1.5 bg-accent status-dot" />
-            <span className="uppercase tracking-widest">{availableForWork}</span>
-          </div>
-        </div>
-      </aside>
+        <p className="wrap label flex items-center gap-2 py-8">
+          <span aria-hidden="true" className="w-1.5 h-1.5 rounded-full bg-accent" />
+          {availableForWork}
+        </p>
+      </div>
     </>
   );
 }
