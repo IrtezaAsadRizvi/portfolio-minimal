@@ -27,6 +27,30 @@
       "showOnHomePage": true
     },
     {
+      "title": "mcp-chaos",
+      "category": "AI",
+      "tag": "MCP / 测试",
+      "description": "面向 MCP 服务器的混沌测试命令行工具。找出单元测试漏掉的问题:重试导致重复执行、句柄可被其他用户使用、请求头与请求体不一致。19 项检查,零依赖。",
+      "stack": ["TypeScript", "Node.js", "MCP"],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/mcp-chaos"
+      },
+      "showOnHomePage": true
+    },
+    {
+      "title": "gaia-agent",
+      "category": "AI",
+      "tag": "AI 智能体",
+      "description": "我在 Hugging Face Agents Course 的结业智能体:基于 Claude 的 smolagents CodeAgent,带有网页搜索、文件、音频和图像工具,并在 GAIA 基准上评分。",
+      "stack": ["Python", "smolagents", "Claude"],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/gaia-agent"
+      },
+      "showOnHomePage": true
+    },
+    {
       "title": "prompt-injection-agent-demo",
       "category": "AI",
       "tag": "AI / 安全",
@@ -40,7 +64,7 @@
     },
     {
       "title": "mcp-stateless-migration",
-      "category": "Tools",
+      "category": "AI",
       "tag": "开发者工具",
       "description": "将 MCP 服务器从有状态迁移到无状态(2026-07-28 规范)的配套代码。不依赖 SDK 手写实现,附带负载均衡演示和 12 个测试。",
       "stack": ["TypeScript", "Node.js", "MCP"],

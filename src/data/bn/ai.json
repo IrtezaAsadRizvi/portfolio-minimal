@@ -21,6 +21,18 @@
     "sectionTitle": "টুল ও পরীক্ষা",
     "tools": [
       {
+        "name": "mcp-chaos",
+        "status": "ওপেন সোর্স · MCP টেস্টিং",
+        "description": "একটি ওপেন সোর্স CLI যা চলমান MCP সার্ভারকে প্রোডাকশনের মতো করেই আক্রমণ করে: একসাথে রিট্রাই, চুরি করা হ্যান্ডেল এবং মিথ্যা হেডার। আসলে যে সাইড ইফেক্ট ঘটে তা গুনে দেখে এবং কী ঠিক করতে হবে বলে দেয়। ৪টি স্যুটে ১৯টি চেক, কোনো LLM বা API কী লাগে না।",
+        "github_url": "https://github.com/IrtezaAsadRizvi/mcp-chaos"
+      },
+      {
+        "name": "gaia-agent",
+        "status": "Hugging Face Agents Course · GAIA",
+        "description": "Claude Sonnet-এ চলা একটি smolagents CodeAgent, কোর্সের শেষ ইউনিটের জন্য তৈরি। ওয়েব সার্চ, উইকিপিডিয়া, স্প্রেডশিট ও PDF, লোকাল Whisper ট্রান্সক্রিপশন, YouTube ট্রান্সক্রিপ্ট এবং ছবি পড়ার টুল রয়েছে।",
+        "github_url": "https://github.com/IrtezaAsadRizvi/gaia-agent"
+      },
+      {
         "name": "nip",
         "status": "ওপেন সোর্স · ReAct এজেন্ট",
         "description": "Ollama-এর উপর Gemma দ্বারা চালিত একটি লোকাল-ফার্স্ট CLI কোড এজেন্ট। টুল-কলিং সহ ReAct লুপ ইমপ্লিমেন্ট করে, যাতে এটি কোনো ক্লাউড কল বা ভেন্ডর লক-ইন ছাড়াই আপনার মেশিনে কোড পড়তে, লিখতে এবং রিফ্যাক্টর করতে পারে।",

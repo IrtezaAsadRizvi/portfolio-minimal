@@ -21,6 +21,18 @@
     "sectionTitle": "أدوات وتجارب",
     "tools": [
       {
+        "name": "mcp-chaos",
+        "status": "مفتوح المصدر · اختبار MCP",
+        "description": "أداة سطر أوامر مفتوحة المصدر تهاجم خادم MCP قيد التشغيل كما ستفعل بيئة الإنتاج: إعادة محاولات متزامنة، ومعرّفات مسروقة، وترويسات كاذبة. تحصي الآثار الجانبية التي تحدث فعلًا وتخبرك بما يجب إصلاحه. 19 فحصًا في 4 مجموعات، بدون LLM أو مفتاح API.",
+        "github_url": "https://github.com/IrtezaAsadRizvi/mcp-chaos"
+      },
+      {
+        "name": "gaia-agent",
+        "status": "Hugging Face Agents Course · GAIA",
+        "description": "وكيل CodeAgent من smolagents يعمل على Claude Sonnet، بُني للوحدة الأخيرة من الدورة. أدوات للبحث في الويب وويكيبيديا وجداول البيانات وملفات PDF، وتفريغ صوتي محلي عبر Whisper، ونصوص يوتيوب وقراءة الصور.",
+        "github_url": "https://github.com/IrtezaAsadRizvi/gaia-agent"
+      },
+      {
         "name": "nip",
         "status": "مفتوح المصدر · وكيل ReAct",
         "description": "وكيل برمجة CLI محلي مدفوع بـ Gemma فوق Ollama. يطبّق حلقة ReAct مع استدعاء الأدوات بحيث يقرأ الكود ويكتبه ويعيد بنيته على جهازك دون أي استدعاءات للسحابة ودون قيود مزوّد.",

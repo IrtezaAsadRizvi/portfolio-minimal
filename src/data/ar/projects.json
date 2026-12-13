@@ -27,6 +27,30 @@
       "showOnHomePage": true
     },
     {
+      "title": "mcp-chaos",
+      "category": "AI",
+      "tag": "MCP / اختبار",
+      "description": "أداة سطر أوامر لاختبار الفوضى لخوادم MCP. تكشف الأخطاء التي تفوتها اختبارات الوحدة: إعادة محاولات تُنفَّذ مرتين، ومعرّفات تعمل للمستخدم الخطأ، وترويسات تخالف جسم الطلب. 19 فحصًا وبدون اعتماديات.",
+      "stack": ["TypeScript", "Node.js", "MCP"],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/mcp-chaos"
+      },
+      "showOnHomePage": true
+    },
+    {
+      "title": "gaia-agent",
+      "category": "AI",
+      "tag": "وكيل ذكاء اصطناعي",
+      "description": "وكيلي النهائي في دورة Hugging Face Agents Course: وكيل CodeAgent من smolagents يعمل على Claude مع أدوات للبحث في الويب والملفات والصوت والصور، ومُقيَّم على معيار GAIA.",
+      "stack": ["Python", "smolagents", "Claude"],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/gaia-agent"
+      },
+      "showOnHomePage": true
+    },
+    {
       "title": "prompt-injection-agent-demo",
       "category": "AI",
       "tag": "ذكاء اصطناعي / أمن",
@@ -40,7 +64,7 @@
     },
     {
       "title": "mcp-stateless-migration",
-      "category": "Tools",
+      "category": "AI",
       "tag": "أدوات للمطوّرين",
       "description": "شيفرة مرافقة لترحيل خادم MCP من ذي حالة إلى عديم الحالة (مواصفة 2026-07-28). مكتوبة يدويًا بدون SDK، مع عرض خلف موازن أحمال و12 اختبارًا.",
       "stack": ["TypeScript", "Node.js", "MCP"],

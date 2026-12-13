@@ -21,6 +21,18 @@
     "sectionTitle": "Herramientas y Experimentos",
     "tools": [
       {
+        "name": "mcp-chaos",
+        "status": "Código abierto · Pruebas MCP",
+        "description": "Una CLI de código abierto que ataca un servidor MCP en ejecución como lo hará producción: reintentos simultáneos, identificadores robados y cabeceras que mienten. Cuenta los efectos secundarios que ocurren de verdad y dice qué corregir. 19 comprobaciones en 4 suites, sin LLM ni clave de API.",
+        "github_url": "https://github.com/IrtezaAsadRizvi/mcp-chaos"
+      },
+      {
+        "name": "gaia-agent",
+        "status": "Hugging Face Agents Course · GAIA",
+        "description": "Un CodeAgent de smolagents sobre Claude Sonnet, creado para la unidad final del curso. Herramientas de búsqueda web, Wikipedia, hojas de cálculo y PDF, transcripción local con Whisper, transcripciones de YouTube y lectura de imágenes.",
+        "github_url": "https://github.com/IrtezaAsadRizvi/gaia-agent"
+      },
+      {
         "name": "nip",
         "status": "Open Source · Agente ReAct",
         "description": "Un agente CLI de programación local-first impulsado por Gemma sobre Ollama. Implementa un bucle ReAct con tool-calling para leer, escribir y refactorizar código en tu máquina sin llamadas a la nube ni vendor lock-in.",

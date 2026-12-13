@@ -21,6 +21,18 @@
     "sectionTitle": "工具与实验",
     "tools": [
       {
+        "name": "mcp-chaos",
+        "status": "开源 · MCP 测试",
+        "description": "一个开源命令行工具,像生产环境那样攻击正在运行的 MCP 服务器:并发重试、被盗用的句柄和说谎的请求头。它统计真实发生的副作用,并告诉你该修什么。4 个套件共 19 项检查,无需 LLM 或 API 密钥。",
+        "github_url": "https://github.com/IrtezaAsadRizvi/mcp-chaos"
+      },
+      {
+        "name": "gaia-agent",
+        "status": "Hugging Face Agents Course · GAIA",
+        "description": "运行在 Claude Sonnet 上的 smolagents CodeAgent,为课程最后一个单元而构建。带有网页搜索、维基百科、表格和 PDF、本地 Whisper 转写、YouTube 字幕和图像读取等工具。",
+        "github_url": "https://github.com/IrtezaAsadRizvi/gaia-agent"
+      },
+      {
         "name": "nip",
         "status": "开源 · ReAct 智能体",
         "description": "运行在 Ollama 上的本地优先 CLI 代码智能体,使用 Gemma。实现带工具调用的 ReAct 循环,可以在你的本机读、写、重构代码,无需调用云端,无厂商锁定。",

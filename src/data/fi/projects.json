@@ -27,6 +27,30 @@
       "showOnHomePage": true
     },
     {
+      "title": "mcp-chaos",
+      "category": "AI",
+      "tag": "MCP / Testaus",
+      "description": "Kaaostestauksen CLI MCP-palvelimille. Löytää virheet, jotka yksikkötestit ohittavat: kahdesti ajetut uudelleenyritykset, väärälle käyttäjälle toimivat kahvat ja otsakkeet, jotka ovat ristiriidassa rungon kanssa. 19 tarkistusta, ei riippuvuuksia.",
+      "stack": ["TypeScript", "Node.js", "MCP"],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/mcp-chaos"
+      },
+      "showOnHomePage": true
+    },
+    {
+      "title": "gaia-agent",
+      "category": "AI",
+      "tag": "AI-agentti",
+      "description": "Lopputyöagenttini Hugging Face Agents Course -kurssille: smolagents CodeAgent Clauden päällä, työkaluina verkkohaku, tiedostot, ääni ja kuvat, pisteytetty GAIA-vertailulla.",
+      "stack": ["Python", "smolagents", "Claude"],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/gaia-agent"
+      },
+      "showOnHomePage": true
+    },
+    {
       "title": "prompt-injection-agent-demo",
       "category": "AI",
       "tag": "AI / Tietoturva",
@@ -40,7 +64,7 @@
     },
     {
       "title": "mcp-stateless-migration",
-      "category": "Tools",
+      "category": "AI",
       "tag": "Kehittäjätyökalut",
       "description": "Oheiskoodi MCP-palvelimen siirtämiseen tilallisesta tilattomaan (määrittely 2026-07-28). Käsin kirjoitettu ilman SDK:ta, mukana kuormantasattu demo ja 12 testiä.",
       "stack": ["TypeScript", "Node.js", "MCP"],

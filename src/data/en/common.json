@@ -62,6 +62,26 @@
     "sectionTitle": "Latest Writing",
     "posts": [
       {
+        "title": "5 Claude Skills That Fix Claude's Lazy Teaching (Learn Anything in a Day)",
+        "date": "DEC 2026",
+        "href": "https://blog.cubed.run/5-claude-skills-that-fix-claudes-lazy-teaching-learn-anything-in-a-day-1bf7d7c64e6d"
+      },
+      {
+        "title": "Your MCP Server Has a Bug Your Tests Will Never Catch. Here's How to Find It.",
+        "date": "DEC 2026",
+        "href": "https://blog.cubed.run/your-mcp-server-has-a-bug-your-tests-will-never-catch-heres-how-to-find-it-c0ad6e548c40"
+      },
+      {
+        "title": "The Easiest Explanation of AI Agents You'll Ever Read",
+        "date": "DEC 2026",
+        "href": "https://blog.cubed.run/what-an-ai-agent-actually-is-a-model-a-menu-of-tools-and-a-loop-05e0a70635f9"
+      },
+      {
+        "title": "Your AI Agent Can Leak Your Secrets Without Ever Mentioning Them",
+        "date": "DEC 2026",
+        "href": "https://blog.cubed.run/your-ai-agent-can-leak-your-secrets-without-ever-mentioning-them-3ecbefbbd8e9"
+      },
+      {
         "title": "How to Choose the Right AI Tool: A 5-Minute Guide for Founders",
         "date": "NOV 2026",
         "href": "/writing/how-to-choose-the-right-ai-tool"
@@ -70,26 +90,6 @@
         "title": "Prompt Injection Against AI Agents",
         "date": "NOV 2026",
         "href": "https://blog.cubed.run/prompt-injection-against-ai-agents-8acd2df13d00"
-      },
-      {
-        "title": "MCP Went Stateless. Here's How I'd Migrate a Server.",
-        "date": "NOV 2026",
-        "href": "https://blog.cubed.run/mcp-went-stateless-heres-how-i-d-migrate-a-server-b8df236638df"
-      },
-      {
-        "title": "How to Feed PDFs to AI the Right Way: 7 Fixes Before You Hit Upload",
-        "date": "NOV 2026",
-        "href": "https://blog.cubed.run/i-fed-my-own-pdfs-to-an-ai-and-watched-it-get-them-wrong-6bdb77d7d0b0"
-      },
-      {
-        "title": "Your MCP Server Is Eating Your Context Window",
-        "date": "NOV 2026",
-        "href": "/writing/mcp-server-context-window"
-      },
-      {
-        "title": "AI-enabled web development: notes from a year of shipping it",
-        "date": "MAY 2026",
-        "href": "/writing/ai-enabled-web-development"
       }
     ]
   },

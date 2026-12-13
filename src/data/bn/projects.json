@@ -27,6 +27,30 @@
       "showOnHomePage": true
     },
     {
+      "title": "mcp-chaos",
+      "category": "AI",
+      "tag": "MCP / টেস্টিং",
+      "description": "MCP সার্ভারের জন্য কেওস টেস্টিং CLI। ইউনিট টেস্টে ধরা পড়ে না এমন বাগ খুঁজে বের করে: রিট্রাইয়ে দুবার চলা কল, ভুল ব্যবহারকারীর জন্য কাজ করা হ্যান্ডেল, এবং বডির সাথে না মেলা হেডার। ১৯টি চেক, কোনো ডিপেন্ডেন্সি নেই।",
+      "stack": ["TypeScript", "Node.js", "MCP"],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/mcp-chaos"
+      },
+      "showOnHomePage": true
+    },
+    {
+      "title": "gaia-agent",
+      "category": "AI",
+      "tag": "AI এজেন্ট",
+      "description": "Hugging Face Agents Course-এর জন্য আমার চূড়ান্ত এজেন্ট: Claude-এর উপর একটি smolagents CodeAgent, ওয়েব সার্চ, ফাইল, অডিও ও ছবির টুলসহ, GAIA বেঞ্চমার্কে মূল্যায়িত।",
+      "stack": ["Python", "smolagents", "Claude"],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/gaia-agent"
+      },
+      "showOnHomePage": true
+    },
+    {
       "title": "prompt-injection-agent-demo",
       "category": "AI",
       "tag": "AI / নিরাপত্তা",
@@ -40,7 +64,7 @@
     },
     {
       "title": "mcp-stateless-migration",
-      "category": "Tools",
+      "category": "AI",
       "tag": "ডেভেলপার টুল",
       "description": "একটি MCP সার্ভারকে স্টেটফুল থেকে স্টেটলেসে (স্পেক 2026-07-28) মাইগ্রেট করার সহায়ক কোড। SDK ছাড়া হাতে লেখা, লোড ব্যালান্সড ডেমো এবং ১২টি টেস্ট সহ।",
       "stack": ["TypeScript", "Node.js", "MCP"],

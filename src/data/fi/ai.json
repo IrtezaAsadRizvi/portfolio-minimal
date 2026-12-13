@@ -21,6 +21,18 @@
     "sectionTitle": "Työkalut ja kokeilut",
     "tools": [
       {
+        "name": "mcp-chaos",
+        "status": "Avoin lähdekoodi · MCP-testaus",
+        "description": "Avoimen lähdekoodin CLI, joka hyökkää käynnissä olevaa MCP-palvelinta vastaan samalla tavalla kuin tuotanto: samanaikaiset uudelleenyritykset, varastetut kahvat ja valehtelevat otsakkeet. Se laskee todella tapahtuvat sivuvaikutukset ja kertoo, mitä korjata. 19 tarkistusta 4 sarjassa, ilman LLM:ää tai API-avainta.",
+        "github_url": "https://github.com/IrtezaAsadRizvi/mcp-chaos"
+      },
+      {
+        "name": "gaia-agent",
+        "status": "Hugging Face Agents Course · GAIA",
+        "description": "Claude Sonnetilla toimiva smolagents CodeAgent, rakennettu kurssin viimeistä yksikköä varten. Työkaluina verkkohaku, Wikipedia, taulukot ja PDF:t, paikallinen Whisper-litterointi, YouTube-tekstitykset ja kuvien lukeminen.",
+        "github_url": "https://github.com/IrtezaAsadRizvi/gaia-agent"
+      },
+      {
         "name": "nip",
         "status": "Open Source · ReAct-agentti",
         "description": "Local-first CLI-koodausagentti, joka toimii Gemmalla Ollaman päällä. Toteuttaa ReAct-silmukan tool-callingilla, joten se voi lukea, kirjoittaa ja refaktoroida koodia koneellasi ilman pilvikutsuja ja ilman toimittajalukkoa.",

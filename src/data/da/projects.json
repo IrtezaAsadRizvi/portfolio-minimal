@@ -27,6 +27,30 @@
       "showOnHomePage": true
     },
     {
+      "title": "mcp-chaos",
+      "category": "AI",
+      "tag": "MCP / Test",
+      "description": "Kaostest-CLI til MCP-servere. Finder de fejl, som enhedstests overser: genforsøg, der kører to gange, handles, der virker for den forkerte bruger, og headere, der modsiger body. 19 tjek, ingen afhængigheder.",
+      "stack": ["TypeScript", "Node.js", "MCP"],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/mcp-chaos"
+      },
+      "showOnHomePage": true
+    },
+    {
+      "title": "gaia-agent",
+      "category": "AI",
+      "tag": "AI-agent",
+      "description": "Min afsluttende agent til Hugging Face Agents Course: en smolagents CodeAgent på Claude med værktøjer til websøgning, filer, lyd og billeder, bedømt på GAIA-benchmarken.",
+      "stack": ["Python", "smolagents", "Claude"],
+      "link": {
+        "label": "GitHub",
+        "href": "https://github.com/IrtezaAsadRizvi/gaia-agent"
+      },
+      "showOnHomePage": true
+    },
+    {
       "title": "prompt-injection-agent-demo",
       "category": "AI",
       "tag": "AI / Sikkerhed",
@@ -40,7 +64,7 @@
     },
     {
       "title": "mcp-stateless-migration",
-      "category": "Tools",
+      "category": "AI",
       "tag": "Udviklerværktøjer",
       "description": "Ledsagende kode til at migrere en MCP-server fra stateful til stateless (specifikation 2026-07-28). Håndskrevet uden SDK, med en load-balanceret demo og 12 tests.",
       "stack": ["TypeScript", "Node.js", "MCP"],

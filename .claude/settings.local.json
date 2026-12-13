@@ -53,7 +53,8 @@
       "Bash(open -a \"Google Chrome\" /Users/irteza/Downloads/IrtezaAsadCoverLetter_PayPay.html)",
       "Bash(open /Users/irteza/Downloads/IrtezaAsadCoverLetter_PayPay.html)",
       "Bash(open -a \"Google Chrome\" /Users/irteza/Downloads/IrtezaAsadCV_AI.html)",
-      "Bash(open /Users/irteza/Downloads/IrtezaAsadCV_AI.html)"
+      "Bash(open /Users/irteza/Downloads/IrtezaAsadCV_AI.html)",
+      "Bash(sips -g pixelWidth -g pixelHeight /Users/irteza/Work/Products/portfolio_new/public/training/certificates/certificate_azure_vnet.jpg)"
     ]
   }
 }
